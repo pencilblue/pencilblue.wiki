@@ -1,1 +1,1 @@
-[View the PencilBlue documentation.](https://pencilblue.org/docs/index.html)
+[View the PencilBlue documentation.](http://pencilblue.github.io)
