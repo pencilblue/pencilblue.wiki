@@ -1,0 +1,10 @@
+
+|Size|Title                                          |
+|8   |Distributed Commands (Notify cluster of events)|
+|1   |Implement Cluster plugin install|
+|1   |Implement Cluster plugin uninstall|
+|3   |Improved template engine performance|
+|3   |Developer Guidelines document|
+|8   |Documentation, documentation, documentation|
+|3   |Abstract low level object service|
+|2   |Service Registry does not update after worker crashes|
