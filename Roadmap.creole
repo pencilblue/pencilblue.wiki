@@ -1,5 +1,5 @@
-
 |Size|Title                                          |
+|1   |Complete feature and bug migration from bitbucket|
 |8   |Distributed Commands (Notify cluster of events)|
 |1   |Implement Cluster plugin install|
 |1   |Implement Cluster plugin uninstall|
