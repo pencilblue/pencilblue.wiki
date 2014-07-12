@@ -1,5 +1,4 @@
 |Size|Title                                          |
-|1   |Complete feature and bug migration from bitbucket|
 |1   |Yuidoc for PluginService|
 |3   |2-Way Distributed Commands (Notify cluster of events)|
 |4   |Plugin Dependencies|
@@ -10,5 +9,7 @@
 |3   |Developer Guidelines document|
 |8   |Code Level documentation for services|
 |8   |Plugin Upload via Admin console|
+|8   |Distributed Media Storage Solution|
+|8   |Upload Plugins to pencilblue.org|
 |3   |Refactor & Abstract low level object service to reduce DB hits|
 |6   |WordPress importer|
