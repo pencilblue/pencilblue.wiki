@@ -11,3 +11,4 @@
 |8   |Code Level documentation for services|
 |8   |Plugin Upload via Admin console|
 |3   |Refactor & Abstract low level object service to reduce DB hits|
+|6   |WordPress importer|
