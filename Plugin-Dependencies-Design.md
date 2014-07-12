@@ -38,3 +38,11 @@ Do we load all dependencies for a plugin at runtime?
 * What is the memory impact of doing that?
 * Any security concerns?
 * Is it better to let the plugins manage when modules should be loaded.  If they need them all at the start they can be required from the plugin's onStart function.
+
+
+Blockers:
+Ability to receive responses from members of the cluster to a command (two-way communication).
+
+
+Workarounds:
+The above blocker can be worked around as long as the environment is 1 process.
