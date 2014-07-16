@@ -1,7 +1,7 @@
 |Size|Title                                          |
 |1   |Yuidoc for PluginService **(DONE)**|
 |3   |#74 2-Way Distributed Commands **(DONE)**|
-|4   |#46 Plugin Dependencies|
+|4   |#46 Plugin Dependencies **(DONE)**|
 |1   |Implement Cluster plugin install|
 |1   |#45 Implement Cluster plugin uninstall|
 |1   |#64 Install button appears for plugins with details.json errors|
