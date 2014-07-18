@@ -13,4 +13,4 @@
 |8   |Distributed Media Storage Solution|
 |8   |Upload Plugins to pencilblue.org|
 |3   |Refactor & Abstract low level object service to reduce DB hits|
-|6   |#76 WordPress importer|
+|6   |#76 WordPress importer **(DONE)**|
