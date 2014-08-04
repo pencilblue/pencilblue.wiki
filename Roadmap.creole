@@ -6,7 +6,7 @@
 |1   |#45 Implement Cluster plugin uninstall **(DONE)**|
 |*   |#23 Publish date converts the timezone **(DONE)**|
 |1   |#64 Install button appears for plugins with details.json errors **(DONE)**|
-|5   |Improved template engine performance (pre-compiled templates)|
+|5   |#136 Improved template engine performance (pre-compiled templates)|
 |3   |Developer Guidelines document|
 |8   |Code Level documentation for services|
 |8   |Plugin Upload via Admin console|
