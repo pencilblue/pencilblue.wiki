@@ -4,10 +4,11 @@ Top 20
 ------
 ##### The top 20 WordPress plugins we would like to be ported (or have new plugins of similar functionality built).
 
-|Plugin|Description|Notes|
-|------|-----------|-----|
+|Plugin|Description|Status|
+|------|-----------|------|
 |Themes|We always need more themes|
 |[Askimet](https://wordpress.org/plugins/akismet/)|Spam comment checker|
+|[Clef](https://wordpress.org/plugins/wpclef/)|Login without passwords|Clef has expressed interest in helping to build a plugin for PencilBlue|
 |[Appointments+](https://premium.wpmudev.org/project/appointments-plus/)|Appointment bookings|
 |[WooCommerce](http://www.woothemes.com/woocommerce/)|eCommerce capabilities|
 |[Yet Another Related Posts Plugin (YARPP)](http://wordpress.org/plugins/yet-another-related-posts-plugin/)|Related posts display|
@@ -25,7 +26,6 @@ Top 20
 |[Disqus](https://wordpress.org/plugins/disqus-comment-system/)|Disqus commenting system|
 |[Duplicate Post](https://wordpress.org/plugins/duplicate-post/)|Copy a post|
 |[WP RSS Multi Importer](https://wordpress.org/plugins/wp-rss-multi-importer/)|Aggregate RSS feeds and display them|
-|[Clef](https://wordpress.org/plugins/wpclef/)|Login without passwords|
 
 Existing functionality
 ----------------------
