@@ -8,7 +8,7 @@ Top 20
 |------|-----------|------|
 |Themes|We always need more themes|
 |[Askimet](https://wordpress.org/plugins/akismet/)|Spam comment checker|
-|[Clef](https://wordpress.org/plugins/wpclef/)|Login without passwords|Clef has said that they would help to build a plugin for PencilBlue|
+|[Clef](https://wordpress.org/plugins/wpclef/)|Login without passwords|Clef said they would help to build a plugin for PencilBlue|
 |[Appointments+](https://premium.wpmudev.org/project/appointments-plus/)|Appointment bookings|
 |[WooCommerce](http://www.woothemes.com/woocommerce/)|eCommerce capabilities|
 |[Yet Another Related Posts Plugin (YARPP)](http://wordpress.org/plugins/yet-another-related-posts-plugin/)|Related posts display|
