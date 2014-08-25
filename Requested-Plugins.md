@@ -4,8 +4,8 @@ Top 20
 ------
 ##### The top 20 WordPress plugins we would like to be ported (or have new plugins of similar functionality built).
 
-|Plugin|Description|
-|------|-----------|
+|Plugin|Description|Notes|
+|------|-----------|-----|
 |Themes|We always need more themes|
 |[Askimet](https://wordpress.org/plugins/akismet/)|Spam comment checker|
 |[Appointments+](https://premium.wpmudev.org/project/appointments-plus/)|Appointment bookings|
@@ -14,7 +14,7 @@ Top 20
 |[WP Smush.it](http://wordpress.org/plugins/wp-smushit/)|Image optimization|
 |[Floating Social](https://premium.wpmudev.org/project/floating-social/)|Floating share icons|
 |[WordPress Reset](http://wordpress.org/plugins/wordpress-reset/)|Site wide factory reset|
-|[Relevanssi](http://wordpress.org/plugins/relevanssi/)|Improved site search|
+|[Relevanssi](http://wordpress.org/plugins/relevanssi/)|Improved site search|The developer does not want to work with Node.js, so this is open for the taking.|
 |[NextGEN Gallery](https://wordpress.org/plugins/nextgen-gallery/)|Media gallery|
 |[Editorial Calendar](https://wordpress.org/plugins/editorial-calendar/)|View upcoming posts in a traditional calendar|
 |[PC Hide Pages](https://wordpress.org/plugins/pc-hide-pages/)|Keep pages from being indexed|
