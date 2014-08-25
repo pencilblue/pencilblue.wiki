@@ -36,8 +36,8 @@ Existing functionality
 * Responsive Themes
 * Google Analytics
 * Google XML Sitemaps
-* Google Adsense
-* Event Calendar
+* [Google Adsense](https://github.com/pencilblue/adsense-pencilblue)
+* [Event Calendar](https://github.com/pencilblue/calendar-pencilblue)
 
 On the roadmap
 --------------
