@@ -1,5 +1,3 @@
-Requested Plugins
-===============
 ##### If you have any questions, or to inform us about completed plugins, reach out to us on Twitter at [@GetPencilBlue](http://twitter.com/getpencilblue) or on the official [PencilBlue subreddit](http://reddit.com/r/pencilblue).
 
 Top 20
