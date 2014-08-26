@@ -17,7 +17,7 @@ Top 20
 |[WordPress Reset](http://wordpress.org/plugins/wordpress-reset/)|Site wide factory reset|
 |[Relevanssi](http://wordpress.org/plugins/relevanssi/)|Improved site search|The developer does not want to work with Node.js, so this is open for the taking.|
 |[NextGEN Gallery](https://wordpress.org/plugins/nextgen-gallery/)|Media gallery|NextGEN has mentioned that they would like more user requests for a plugin|
-|[Editorial Calendar](https://wordpress.org/plugins/editorial-calendar/)|View upcoming posts in a traditional calendar|
+|[Co Schedule Editorial Calendar](http://www.brandonuttley.com/editorial-calendar-for-wordpress/)|View upcoming posts in a traditional calendar|
 |[PC Hide Pages](https://wordpress.org/plugins/pc-hide-pages/)|Keep pages from being indexed|
 |[Captcha](https://wordpress.org/plugins/captcha/)| Captcha in signup forms|
 |[Pinterest Pin It Button For Images](http://wordpress.org/plugins/pinterest-pin-it-button-for-images/)|Adds a "Pin It" button on images|
