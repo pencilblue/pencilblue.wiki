@@ -1,7 +1,7 @@
 **Jump to:**
-* [Windows](#user-content--windows-installation)
-* [Mac](#user-content--mac-installation)
-* [Linux](#user-content--linux-installation)
+* [Windows](#-windows-installation)
+* [Mac](#-mac-installation)
+* [Linux](#-linux-installation)
 
 # ![](http://i.imgur.com/B1Di09j.png?1) Windows Installation
 ### Download and install Node.js
