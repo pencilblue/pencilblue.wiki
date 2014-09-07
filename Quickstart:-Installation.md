@@ -1,9 +1,9 @@
 **Jump to:**
-* [Windows](#Windows Installation)
+* [Windows](#user-content--windows-installation)
 * [Mac](#user-content--mac-installation)
-* [Linux](#Linux Installation)
+* [Linux](#user-content--linux-installation)
 
-# Windows Installation
+# ![](http://i.imgur.com/B1Di09j.png?1) Windows Installation
 ### Download and install Node.js
 1. In the browser, go to http://nodejs.org/download and download the latest version of the Node.js Windows msi installer for your processor type.
 2. Run the downloaded msi installer file and follow the instructions in the install program.
@@ -41,3 +41,5 @@ The easiest way to install MongoDB on Mac is through [Homebrew](brew.sh). If you
 2. Run ```pencilblue install [directory]``` where directory is the name of the folder you want PencilBlue to be installed to. Follow the instructions.
 3. cd to the directory you installed PencilBlue to and run ```pencilblue start```
 4. You should now be able to navigate to your install of PencilBlue through the URL you specified in the install.
+
+# ![](http://i.imgur.com/U1ZbThg.png?1) Linux Installation
