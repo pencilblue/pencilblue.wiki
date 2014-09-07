@@ -1,6 +1,6 @@
 **Jump to:**
 * [Windows](#Windows Installation)
-* [Mac](#mac-installation)
+* [Mac](#user-content--mac-installation)
 * [Linux](#Linux Installation)
 
 # Windows Installation
