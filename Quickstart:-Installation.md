@@ -34,7 +34,7 @@ The easiest way to install MongoDB on Mac is through [Homebrew](brew.sh). If you
 2. In the terminal, run ```brew install mongodb```
 
 ### Install the PencilBlue command-line interface tool
-1. In the terminal, run ```sudo npm install -g pencilblue-cli``` and enter your password when prompted.
+1. In the terminal, run ```npm install -g pencilblue-cli``` to install the command-line interface through [NPM](http://npmjs.org).
 
 ### Install and Run PencilBlue
 1. Once pencilblue-cli is installed, in the terminal, cd to the directory that you want the PencilBlue directory to install to.
@@ -43,3 +43,29 @@ The easiest way to install MongoDB on Mac is through [Homebrew](brew.sh). If you
 4. You should now be able to navigate to your install of PencilBlue through the URL you specified in the install.
 
 # ![](http://i.imgur.com/U1ZbThg.png?1) Linux Installation
+### Download and Install Node.js
+* Ubuntu/Debian
+ 1. Ubuntu's package manager has an outdated version of Node.js, so you'll need to add a repository to install
+ 2. In a terminal, run ```curl -sL https://deb.nodesource.com/setup | sudo bash -```
+ 3. Then run ```sudo apt-get install nodejs``` to install the latest version of Node.js
+* Fedora
+ 1. In a terminal, run ```sudo yum install nodejs npm```
+* Arch
+ 1. In a terminal, run ```pacman -S nodejs```
+
+### Download and Install MongoDB
+* Ubuntu/Debian
+ 1. In a terminal, run ```sudo apt-get install mongodb```
+* Fedora
+ 1. In a terminal, run ```sudo yum install mongodb```
+* Arch
+ 1. In a terminal, run ```pacman -S mongodb```
+
+### Install the PencilBlue command-line interface tool
+1. In the terminal, run ```npm install -g pencilblue-cli``` to install the command-line interface through [NPM](http://npmjs.org).
+
+### Install and Run PencilBlue
+1. Once pencilblue-cli is installed, in the terminal, cd to the directory that you want the PencilBlue directory to install to.
+2. Run ```pencilblue install [directory]``` where directory is the name of the folder you want PencilBlue to be installed to. Follow the instructions.
+3. cd to the directory you installed PencilBlue to and run ```pencilblue start```
+4. You should now be able to navigate to your install of PencilBlue through the URL you specified in the install.
