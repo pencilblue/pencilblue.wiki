@@ -1,6 +1,6 @@
 **Jump to:**
 * [Windows](#Windows Installation)
-* [Mac](#Mac Installation)
+* [Mac](#mac-installation)
 * [Linux](#Linux Installation)
 
 # Windows Installation
@@ -22,7 +22,7 @@
 3. cd to the directory you installed PencilBlue to and run ```pencilblue start```
 4. You should now be able to navigate to your install of PencilBlue through the URL you specified in the install.
 
-# Mac Installation
+# ![](http://i.imgur.com/bnQ2lN3.png?1) Mac Installation
 ### Download and install Node.js
 1. In the browser, go to http://nodejs.org/download and download the latest version of the Node.js Mac pkg installer.
 2. Run the downloaded pkg installer file and follow the instructions in the install program.
