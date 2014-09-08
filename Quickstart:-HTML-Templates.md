@@ -99,7 +99,7 @@ AdminIndexController.prototype.render = function(cb) {
 };
 ```
 
-In this example, the template service will automatically replace ```^user_first_name^``` with the currently logged in user's first name. For more complicated replacements, we can define a function to calculate the right string to overwrite the directive with:
+In this example, the template service will automatically replace ```^user_name^``` with the currently logged in user's first name. For more complicated replacements, we can define a function to calculate the right string to overwrite the directive with:
 
 ```JavaScript
 AdminIndexController.prototype.render = function(cb) {
