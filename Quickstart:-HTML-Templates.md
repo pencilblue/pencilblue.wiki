@@ -21,3 +21,32 @@ AdminIndexController.prototype.render = function(cb) {
     });
 };
 ```
+
+The previous code does the following:
+
+1. Creates a controller called *AdminIndexController*.
+2. Extends the controller with the PencilBlue base controller, which contains standard controller elements, including an object instance of the template service.
+3. In the render function, tells the template service to load the *admin/index* template and receives the result in a callback function.
+4. Uses the render function's callback function to tell PencilBlue that the content to render is the result from the template service load.
+
+### Global Directives
+HTML templates can contain several globally accessible directives that will automatically add dynamic content to pages. There are three major global directives:
+
+* ```^tmp_[subtemplate]^```: subloads a template
+* ```^loc_[localizaton_key]^```: loads localized text
+* ```^analytics^```: loads code for installed analytics providers
+
+Using all three, the *admin/index* template might look like this:
+
+```HTML
+<!-- Loads template at admin/head.html -->
+^tmp_admin=head^
+<div class="container">
+    <!-- Retrieves the HELLO_WORLD localized text -->
+    ^loc_HELLO_WORLD^
+</div>
+<!-- Loads analytics code -->
+^analytics^
+<!-- Loads template at admin/footer.html -->
+^tmp_admin=footer^
+```
