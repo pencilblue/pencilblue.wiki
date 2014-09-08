@@ -1,3 +1,7 @@
+**Jump to:**
+
+* [The Template Service](#-the-template-service)
+
 HTML templates are definitions of page views that get populated with relevant information. PencilBlue uses the common Model/View/Controller structure, where templates are loaded by page controllers (application logic files) and modified by information from the database, before being sent to the user's browser as a completed page.
 
 On top of traditional MVC structure, PencilBlue HTML templates also utilize a hierarchical loading pattern, where plugins override core templates. They also use both static and configurable directives that allow the injection of complicated data outputs.
@@ -107,3 +111,16 @@ AdminIndexController.prototype.render = function(cb) {
 ```
 
 In this example, whenever the template service runs into ```^user_name^``` it will generate a random number and return a name based on the value.
+
+### Hierarchical Loading of Templates
+PencilBlue utilizes a methodology of template loading by which plugins can easily override core template files. This means that a plugin can be written that consists of nothing more than a HTML template meant to override the layout of a page, by matching the core template's file structure. PencilBlue prioritizes templates in the following order:
+
+1. The template exists in the active theme
+2. The template exists in a plugin
+3. The template exists in the core code of PencilBlue
+
+For example, in order to override the ```admin/index.html``` template, you must install a plugin that has its own template under ```admin/index.html```. The full path of that template could be ```/plugins/my_plugin/templates/admin/index.html```.
+
+If the active theme of the site also has a template under ```admin/index.html`` then it will take priority over your plugin's template.
+
+You can see this type of overriding in the [Portfolio Theme](https://github.com/pencilblue/pencilblue/blob/master/plugins/portfolio/templates/admin/content/pages/new_page.html) where the new and edit page screens are edited to allow for the inclusion of a hero image field.
