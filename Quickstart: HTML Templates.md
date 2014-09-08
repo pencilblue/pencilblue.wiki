@@ -1,6 +1,9 @@
 **Jump to:**
 
 * [The Template Service](#the-template-service)
+* [Global Directives](#global-directives)
+* [Custom Directives](#custom-directives)
+* [Hierarchical Loading of Templates](#hierarchical-loading-of-templates)
 
 HTML templates are definitions of page views that get populated with relevant information. PencilBlue uses the common Model/View/Controller structure, where templates are loaded by page controllers (application logic files) and modified by information from the database, before being sent to the user's browser as a completed page.
 
