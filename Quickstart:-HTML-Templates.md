@@ -10,7 +10,7 @@ HTML templates are definitions of page views that get populated with relevant in
 On top of traditional MVC structure, PencilBlue HTML templates also utilize a hierarchical loading pattern, where plugins override core templates. They also use both static and configurable directives that allow the injection of complicated data outputs.
 
 ### The Template Service
-The PencilBlue [template service](https://github.com/pencilblue/pencilblue/blob/master/include/service/entities/template_service.js), located at ```/include/service/entities/template_service.js```, loads HTML templates into controllers and overwrites directives with the proper content. If we wanted to load a template located at ```/templates/admin/index.html`` and output its raw content, we would use the following code in a controller:
+The PencilBlue [template service](https://github.com/pencilblue/pencilblue/blob/master/include/service/entities/template_service.js), located at ```/include/service/entities/template_service.js```, loads HTML templates into controllers and overwrites directives with the proper content. If we want to load a template located at ```/templates/admin/index.html``` and output its raw content, we would use the following code in a controller:
 
 ```JavaScript
 // Instantiate the controller
