@@ -66,3 +66,44 @@ After being loaded through the template service, output of this page might look 
     </body>
 </html>
 ```
+
+### Custom Directives
+Sometimes you'll want to create your own directives for injecting custom data into pages. PencilBlue makes this easy through the template services *registerLocal* function.
+
+To add a custom directive to a HTML template, first wrap a custom directive name in up carets (^):
+
+```HTML
+^tmp_admin=head^
+<div class="container">
+    <!-- Add a custom directive to inject a user's first name -->
+    ^loc_HELLO^ ^user_name^
+</div>
+^analytics^
+^tmp_admin=footer^
+```
+
+Then call the *registerLocal* function before the template service's load function:
+```JavaScript
+AdminIndexController.prototype.render = function(cb) {
+    this.ts.registerLocal('user_name', this.session.authentication.user.first_name);
+    this.ts.load('admin/index', function(error, result) {
+        cb({content: result});
+    });
+};
+```
+
+In this example, the template service will automatically replace ```^user_first_name^``` with the currently logged in user's first name. For more complicated replacements, we can define a function to calculate the right string to overwrite the directive with:
+
+```JavaScript
+AdminIndexController.prototype.render = function(cb) {
+    this.ts.registerLocal('user_name', function(flag, cb) {
+        var randomInt = parseInt(Math.random() * 100);
+        cb(randomInt < 50 ? 'Dude' : 'Chico');
+    });
+    this.ts.load('admin/index', function(error, result) {
+        cb({content: result});
+    });
+};
+```
+
+In this example, whenever the template service runs into ```^user_name^``` it will generate a random number and return a name based on the value.
