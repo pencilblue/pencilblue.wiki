@@ -1,6 +1,7 @@
 # Quickstart
 * [Installation](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Installation)
 * [Configuration](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Configuration)
+* [HTML Templates](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-HTML-Templates)
 
 # Other Links
 * [Tutorial articles](https://pencilblue.org/section/tutorials)
