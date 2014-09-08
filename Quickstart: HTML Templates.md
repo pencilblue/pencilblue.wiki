@@ -75,7 +75,7 @@ After being loaded through the template service, output of this page might look 
 ```
 
 ### Custom Directives
-Sometimes you'll want to create your own directives for injecting custom data into pages. PencilBlue makes this easy through the template services *registerLocal* function.
+Sometimes you'll want to create your own directives for injecting custom data into pages. PencilBlue makes this easy through the template service's *registerLocal* function.
 
 To add a custom directive to a HTML template, first wrap a custom directive name in up carets (^):
 
