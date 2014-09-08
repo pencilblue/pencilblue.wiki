@@ -126,4 +126,4 @@ For example, in order to override the ```admin/index.html``` template, you must 
 
 If the active theme of the site also has a template under ```admin/index.html``` then it will take priority over your plugin's template.
 
-You can see this type of overriding in the [Portfolio Theme](https://github.com/pencilblue/pencilblue/blob/master/plugins/portfolio/templates/admin/content/pages/new_page.html) where the new and edit page screens are edited to allow for the inclusion of a hero image field.
+You can see this type of overriding in the [Portfolio Theme](https://github.com/pencilblue/pencilblue/blob/master/plugins/portfolio/templates/admin/content/pages/new_page.html) where the new and edit page screens are overridden to allow for the inclusion of a hero image field.
