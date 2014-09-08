@@ -1,7 +1,7 @@
 The config.json file allows you to modify the core application settings for PencilBlue. Anything that is set in the core config file, located at ```/include/config.js```, can be overwritten.
 
 ### Creating the config.json File
-Note: if you installed PencilBlue via [pencilblue-cli](https://www.npmjs.org/package/pencilblue-cli), your config.json file will already be created and located in the root directory of your installation.
+**Note:** if you installed PencilBlue via [pencilblue-cli](https://www.npmjs.org/package/pencilblue-cli), your config.json file will already be created and located in the root directory of your installation.
 
 1. Copy the supplied sample.config.json file and save it as config.json, either in the root directory of your installation or ```/etc/pencilblue/config.json```. PencilBlue will load the file from either location.
 2. Open the config.json file and edit it to meet your desired configuration.
