@@ -1,6 +1,6 @@
 # PencilBlue Wiki
 
-### [Quickstart Guide](https://github.com/pencilblue/pencilblue/wiki/Quickstart%20Guide) (in progress)
+### [Quickstart Guide](https://github.com/pencilblue/pencilblue/wiki/Quickstart%20Guide) (work in progress)
 
 [Tutorial articles](https://pencilblue.org/section/tutorials)
 
