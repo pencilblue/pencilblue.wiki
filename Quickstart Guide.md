@@ -4,3 +4,4 @@
 Here you'll find links to tutorials that will teach you how to accomplish individual tasks with PencilBlue.
 
 * [Installation](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Installation)
+* [Configuration](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Configuration)
