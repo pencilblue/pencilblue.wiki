@@ -50,3 +50,19 @@ Using all three, the *admin/index* template might look like this:
 <!-- Loads template at admin/footer.html -->
 ^tmp_admin=footer^
 ```
+
+After being loaded through the template service, output of this page might look like this:
+
+```HTML
+<html>
+    <head>
+        <title>My Site</title>
+    </head>
+    <body>
+        <div class="container">
+            Hello World
+        </div>
+        <script>(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,'script','//www.google-analytics.com/analytics.js','ga');ga('create', 'UA-1234567-8', 'mysite.com');ga('send', 'pageview');</script>
+    </body>
+</html>
+```
