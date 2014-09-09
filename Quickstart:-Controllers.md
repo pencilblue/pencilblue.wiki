@@ -29,6 +29,26 @@ MyController.prototype.render = function(cb) {
         code: 200,
         content: 'Hello, World'
     };
-    cb(content)
+    cb(output);
+};
+```
+
+Very few pages are going to render hardcoded strings. Most of them will load a HTML template with the template service, like in the following example.
+
+```JavaScript
+var MyController = function(){};
+
+//inheritance
+util.inherits(MyController, pb.BaseController);
+
+MyController.prototype.render = function(cb) {
+    var output = {
+        content_type: 'text/html',
+        code: 200
+    };
+    this.ts.load('hello_world', function(error, result) {
+        output.content = result;
+        cb(output);
+    });
 };
 ```
