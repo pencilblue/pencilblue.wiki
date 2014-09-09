@@ -85,3 +85,32 @@ GoogleAnalytics.onStartup = function(cb) {
     cb(null, true);
 };
 ```
+
+### Adding a Service to a Plugin
+Plugins can offer services for use by themselves or other plugins. Services allow for the repeated use of common functions without having to duplicate code in every plugin performing the same actions.
+
+All services reside in the ```/services``` folder of the plugin. All services must have an *init* function. This function will be called by PencilBlue when it loads the plugin into the system. The *init* function doesn't need to contain any functionality, but it must be there.
+
+In this example, the sample plugin initializes its TextCreator service.
+
+```JavaScript
+// Initialize the service object
+function TextCreaterService() {};
+
+// This function will be called when PencilBlue loads the service
+TextCreaterService.init = function(cb) {
+    pb.log.debug("TextCreaterService: Initialized");
+    cb(null, true);
+};
+```
+
+After you've initialized the service, you can create any function you want tied to that service. The service will be retrievable through the plugin service's [*getService* function](https://github.com/pencilblue/pencilblue/blob/master/include/service/entities/plugin_service.js#L1263). In this example, we retrieve the sample plugin's TextCreatorService and call its *getText* function.
+
+```JavaScript
+// Retrieve the object from /services/text_creator.js in the sample plugin
+var textCreator = pb.plugins.getService('text_creator', 'sample');
+
+textCreator.getText(function(err, text) {
+    ...
+});
+```
