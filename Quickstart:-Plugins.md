@@ -114,3 +114,9 @@ textCreator.getText(function(err, text) {
     ...
 });
 ```
+
+### Other Plugin File Types
+Other plugin types are covered in their respective quickstart sections:
+
+* [HTML Templates](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-HTML-Templates)
+* [Controllers](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Controllers)
