@@ -1,6 +1,9 @@
 **Jump to:**
 
 * [The Base Controller](#the-base-controller)
+* [Rendering Pages](#rendering-pages)
+* [Registering Routes](#registering-routes)
+* [Putting It All Together](#putting-it-all-together)
 
 Controllers are what contain the logic of your PencilBlue website. They are the middlemen between your data and [HTML templates](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-HTML-Templates), pulling information from the database and fitting it into a layout for user consumption.
 
