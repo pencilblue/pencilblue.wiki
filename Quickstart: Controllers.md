@@ -13,3 +13,22 @@ util.inherits(MyController, pb.BaseController);
 ```
 
 ### Rendering Pages
+When a controller is loaded, the application will attempt to run the controller's *render* function. This function has a single parameter of a callback function to return the content to be rendered, including HTML header information like content-type and status code.
+
+The following Javascript instantiates a controller and returns a string as an HTML output with the render function.
+
+```JavaScript
+var MyController = function(){};
+
+//inheritance
+util.inherits(MyController, pb.BaseController);
+
+MyController.prototype.render = function(cb) {
+    var output = {
+        content_type: 'text/html',
+        code: 200,
+        content: 'Hello, World'
+    };
+    cb(content)
+};
+```
