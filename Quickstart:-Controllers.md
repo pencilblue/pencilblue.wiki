@@ -8,7 +8,7 @@ The following JavaScript code instantiates a new controller and has it extend Ba
 ```JavaScript
 var MyController = function(){};
 
-//inheritance
+// Extend the base controller
 util.inherits(MyController, pb.BaseController);
 ```
 
@@ -20,7 +20,7 @@ The following Javascript instantiates a controller and returns a string as an HT
 ```JavaScript
 var MyController = function(){};
 
-//inheritance
+// Extend the base controller
 util.inherits(MyController, pb.BaseController);
 
 MyController.prototype.render = function(cb) {
@@ -38,7 +38,7 @@ Very few pages are going to render hardcoded strings. Most of them will load a H
 ```JavaScript
 var MyController = function(){};
 
-//inheritance
+// Extend the base controller
 util.inherits(MyController, pb.BaseController);
 
 MyController.prototype.render = function(cb) {
@@ -54,7 +54,7 @@ MyController.prototype.render = function(cb) {
 ```
 
 ### Registering Routes
-Your plugins' custom controllers will need to register new routes or override existing ones. This is accomplished with the *getRoutes* function in your controller.
+Your plugins' custom controllers will need to register new routes or override existing ones. This is accomplished with the *getRoutes* function in your controller. Note that the *getRoutes* function is tied directly to the controller and not its prototype.
 
 ```JavaScript
 MyController.getRoutes = function(cb) {
@@ -74,4 +74,41 @@ MyController.getRoutes = function(cb) {
     }];
     cb(null, routes);
 };
+```
+
+### Putting It All Together
+With all the pieces in place, a basic but complete controller might look like the following example.
+
+```JavaScript
+// Instantiate the controller
+var MyController = function(){};
+
+// Extend the base controller
+util.inherits(MyController, pb.BaseController);
+
+// Define the content to be rendered
+MyController.prototype.render = function(cb) {
+    var output = {
+        content_type: 'text/html',
+        code: 200
+    };
+    this.ts.load('hello_world', function(error, result) {
+        output.content = result;
+        cb(output);
+    });
+};
+
+// Define the routes for the controller
+MyController.getRoutes = function(cb) {
+    var routes = [{
+        method: 'get',
+        path: "/hello-world",
+        auth_required: false,
+        content_type: 'text/html'
+    }];
+    cb(null, routes);
+};
+
+// Export the controller so it can be loaded into the application
+module.exports = MyController;
 ```
