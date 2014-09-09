@@ -1,8 +1,8 @@
 ![PencilBlue](https://pencilblue.org/img/pb_logo.png)
 
+### Quickstart Guide Subjects
 **Note:** this is a work in progress
 
-### Quickstart Guide Subjects
 Here you'll find links to tutorials that will teach you how to accomplish individual tasks with PencilBlue.
 
 * [Installation](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Installation)
