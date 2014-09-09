@@ -52,3 +52,26 @@ MyController.prototype.render = function(cb) {
     });
 };
 ```
+
+### Registering Routes
+Your plugins' custom controllers will need to register new routes or override existing ones. This is accomplished with the *getRoutes* function in your controller.
+
+```JavaScript
+MyController.getRoutes = function(cb) {
+    var routes = [{
+        // Only allow registered users to see the page
+        method: 'get',
+        path: "/hello-world",
+        auth_required: true,
+        access_level: ACCESS_USER,
+        content_type: 'text/html'
+    }, {
+        // Override the home page
+        method: 'get',
+        path: "/",
+        auth_required: false,
+        content_type: 'text/html'
+    }];
+    cb(null, routes);
+};
+```
