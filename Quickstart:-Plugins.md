@@ -34,6 +34,31 @@ Every plugin must have a main module file that describes how the plugin is to be
 
 Common actions on install and uninstall are creating and destroying custom object definitions and preparing data that the plugin will use. Common actions on startup and shutdown include creating global directives for the template service and adding custom menu items to the admin section.
 
+In this example, the Adsense plugin, on install, creates the custom object that will hold the data needed to define ads.
+
+```JavaScript
+// The following will happen when the plugin is installed
+Adsense.onInstall = function(cb) {
+    var self = this;
+    // Create a new instance of the custom object service
+    var cos = new pb.CustomObjectService();
+
+    // Check to see if an adsense_ad object type already exists
+    cos.loadTypeByName('adsense_ad', function(err, adsenseAd) {
+        // If the adsense_ad object type doesn't exist, define it
+        if(!adsenseAd) {
+            var adValues = {name: 'adsense_ad', fields: {name: {field_type: 'text'}, ad_id: {field_type: 'number'}}};
+            cos.saveType(adValues, function(err, adsenseAd) {
+                cb(null, true);
+            });
+        }
+        else {
+            cb(null, true);
+        }
+    });
+};
+```
+
 In the following example, the Google Analytics plugin registers itself with the analytics manager on startup. It retrieves the *google_analytics_tracking_id* and *demographics_support* settings from the plugin settings defined in the *details.json* file, and returns the appropriate tracking script string to AnalyticsManager.
 
 ```JavaScript
