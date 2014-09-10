@@ -183,7 +183,7 @@ Themes are meant to be shells in which users put their own content, so we'll wan
     {
         "name": "landing_page_subheader"
         "value": ""
-    },
+    }
 ],
 ```
 
