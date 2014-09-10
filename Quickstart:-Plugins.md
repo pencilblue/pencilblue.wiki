@@ -1,7 +1,7 @@
 **Jump to:**
 
 * [The Basics of Plugins](#the-basics-of-plugins)
-* [The details.json File](#the-details.json-file)
+* [The details.json File](#the-detailsjson-file)
 * [The Main Module File](#the-main-module-file)
 * [Adding a Service to a Plugin](#adding-a-service-to-a-plugin)
 * [Other Plugin File Types](#other-plugin-file-types)
