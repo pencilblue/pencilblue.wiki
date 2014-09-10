@@ -10,3 +10,4 @@ Here you'll find links to tutorials that will teach you how to accomplish indivi
 * [HTML Templates](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-HTML-Templates)
 * [Controllers](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Controllers)
 * [Plugins](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Plugins)
+* [Localization](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Localization)
