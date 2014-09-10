@@ -1,3 +1,11 @@
+**Jump to:**
+
+* [The Basics of Plugins](#the-basics-of-plugins)
+* [The details.json File](#the-details.json-file)
+* [The Main Module File](#the-main-module-file)
+* [Adding a Service to a Plugin](#adding-a-service-to-a-plugin)
+* [Other Plugin File Types](#other-plugin-file-types)
+
 Plugins are the way to change the look and functionality of PencilBlue, which was designed, from the ground up, to be modified in almost any way imaginable. Plugins can be themes, feature additions, changes to core functionality, or even services that other plugins can build off of.
 
 ### The Basics of Plugins
