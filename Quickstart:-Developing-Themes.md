@@ -207,5 +207,32 @@ You'll notice a few new directives being used, here's what they'll get replaced 
 * ```^bootstrap_css_src^``` the url for Bootstrap's CSS (CDN, Bower, or custom)
 * ```^jquery_src^``` the url for the jQuery library
 * ```^bootstrap_js_src``` the url for Bootstrap's JavaScript
-* ```^landing_page_headline``` we'll make this load our headline setting
-* ```^landing_page_subheader``` we'll make this load our subheader setting
+* ```^landing_page_headline^``` we'll make this load our headline setting
+* ```^landing_page_subheader^``` we'll make this load our subheader setting
+
+Now let's modify the landing page controller to load our theme's settings and replace our custom directives with them. Change the *render* function in ```/plugins/company/controllers/landing_page.js``` to this:
+
+```JavaScript
+LandingPage.prototype.render = function(cb) {
+    // Allows us to call this.[whatever] from inside anonymous functions 
+    var self = this;
+    var output = {
+        content_type: 'text/html',
+        code: 200
+    };
+    
+    //Load the headline setting from the company plugin
+    pb.plugins.getSetting('landing_page_headline', 'company', function(err, headline) {
+        //Load the subheader setting
+        pb.plugins.getSetting('landing_page_subheader', 'company', function(err, subheader) {
+            // Register the custom directives
+            self.ts.registerLocal('landing_page_headline', headline);
+            self.ts.registerLocal('landing_page_subheader', subheader);
+            self.ts.load('landing_page', function(error, result) {
+                output.content = result;
+                cb(output);
+            });
+        });
+    });
+};
+```
