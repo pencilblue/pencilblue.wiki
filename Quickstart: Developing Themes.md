@@ -148,3 +148,5 @@ You'll notice that the *render* function of the controller is loading a template
     </body>
 </html>
 ```
+
+You'll see that the *title* tag contains the global directive of ```^site_name^```, which will be replaced with the site name from the [website configuration](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Configuration).
