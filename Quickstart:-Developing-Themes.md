@@ -150,3 +150,6 @@ You'll notice that the *render* function of the controller is loading a template
 ```
 
 You'll see that the *title* tag contains the global directive of ```^site_name^```, which will be replaced with the site name from the [website configuration](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Configuration).
+
+### Installing and Activating Your Theme
+In order for the new theme to be used by PencilBlue, it must first be installed and set as the active theme in the admin section. In a browser, navigate to your site's /admin directory, log in, and navigate to *Plugins->Manage*.
