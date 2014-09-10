@@ -1,3 +1,12 @@
+**Jump to:**
+
+* [Create the Plugin](#create-the-plugin)
+* [Build a Custom Page](#build-a-custom-page)
+* [Installing and Activating Your Theme](#installing-and-activating-your-theme)
+* [Adding Custom Settings](#adding-custom-settings)
+* [Changing Plugin Settings](#changing-plugin-settings)
+* [Next Steps](#next-steps)
+
 **Note:** you may want to read [HTML Templates](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-HTML-Templates), [Controllers](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Controllers), and [Plugins](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Plugins) before starting this quickstart subject. They cover the more general topics of setting up a plugin and providing alternate controllers and templates for existing PencilBlue pages.
 
 Themes are an integral part of website development with PencilBlue, and we've added multiple tools to simplify the process for developers. From [hierarchical loading](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-HTML-Templates#hierarchical-loading-of-templates) of templates, to built-in [localization](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Localization), to a slew of services designed to easily retrieve the data you need, you'll find that building themes for PencilBlue is a quick and repeatable process.
