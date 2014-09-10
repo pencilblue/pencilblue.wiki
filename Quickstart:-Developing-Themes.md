@@ -103,7 +103,7 @@ Company.onShutdown = function(cb) {
 module.exports = Company;
 ```
 
-We'll be adding more to these files later, but for now the minimum requirements will do.
+We'll be adding more to the *details.json* file later, but for now the minimum requirements will do.
 
 ### Build a Custom Page
 Many themes are tailored to the a certain niche of website and offer the creation and management of pages that are expected of their genre. The home page of one theme might be a blog feed, like the default PencilBlue theme, while another might be a landing page with information on a compan. For the latter type, the root route of PencilBlue must be overridden with a landing page controller.
