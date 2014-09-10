@@ -1,0 +1,136 @@
+**Note:** you may want to read [HTML Templates](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-HTML-Templates), [Controllers](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Controllers), and [Plugins](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Plugins) before starting this quickstart subject. They cover the more general topics of setting up a plugin and providing alternate templates for existing PencilBlue pages.
+
+Themes are an integral part of website development with PencilBlue, and we've added multiple tools to simplify the process for developers. From [hierarchical loading](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-HTML-Templates#hierarchical-loading-of-templates) of templates, to built-in [localization](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Localization), to a slew of services designed to easily retrieve the data you need, you'll find that building themes for PencilBlue is a quick and repeatable process.
+
+### Create the Plugin
+For this quickstart, we'll be creating a theme called "Company Website." Create a new plugin in ```/plugins/company/``` and add a *details.json* file with the following content:
+
+```JSON
+{
+    "uid": "company",
+    "name": "Company Website",
+    "description": "A company website theme example.",
+    "version": "0.0.1",
+    "icon": "/imgs/sample.ico",
+    "author": {
+        "name": "John Doe",
+        "email": "john.doe@customdev.com",
+        "website": "http://www.customdev.com",
+        "contributors": [
+            {
+                "name": "Jane Doe",
+                "email": "jane.doe@customdev.com"
+            }
+        ]
+    },
+    "settings": [],
+    "permissions": {
+        "ACCESS_USER": [],
+        "ACCESS_WRITER": [],
+        "ACCESS_EDITOR": [],
+        "ACCESS_MANAGING_EDITOR": []
+    },
+    "main_module": {
+        "path": "company.js"
+    },
+    "theme": {
+        "settings": [],
+        "content_templates":[]
+    }
+}
+```
+
+The next thing we'll need to create in the main module file listed in *details.json*. Create ```/plugins/company/company.js``` and add the following code:
+
+```JavaScript
+function CompanyWebsite(){}
+
+/**
+ * Called when the application is being installed for the first time.
+ *
+ * @param cb A callback that must be called upon completion.  cb(err, result).
+ * The result is ignored
+ */
+Company.onInstall = function(cb) {
+    cb(null, true);
+};
+
+/**
+ * Called when the application is uninstalling this plugin.  The plugin should
+ * make every effort to clean up any plugin-specific DB items or any in function
+ * overrides it makes.
+ *
+ * @param cb A callback that must be called upon completion.  cb(err, result).
+ * The result is ignored
+ */
+Company.onUninstall = function(cb) {
+    cb(null, true);
+};
+
+/**
+ * Called when the application is starting up. The function is also called at
+ * the end of a successful install. It is guaranteed that all core PB services
+ * will be available including access to the core DB.
+ *
+ * @param cb A callback that must be called upon completion.  cb(err, result).
+ * The result is ignored
+ */
+Company.onStartup = function(cb) {
+    cb(null, true);
+};
+
+/**
+ * Called when the application is gracefully shutting down.  No guarantees are
+ * provided for how much time will be provided the plugin to shut down.
+ *
+ * @param cb A callback that must be called upon completion.  cb(err, result).
+ * The result is ignored
+ */
+Company.onShutdown = function(cb) {
+    cb(null, true);
+};
+
+//exports
+module.exports = Company;
+```
+
+We'll be adding more to these files later, but for now the minimum requirements will do.
+
+### Build a Custom Page
+Many themes are tailored to the a certain niche of website and offer the creation and management of pages that are expected of their genre. The home page of one theme might be a blog feed, like the default PencilBlue theme, while another might be a landing page with information on a compan. For the latter type, the root route of PencilBlue must be overridden with a landing page controller.
+
+Following the steps from the [controllers quickstart](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Controllers#putting-it-all-together), we'll start by creating a basic controller for the landing page at ```/plugins/company/controllers/landing_page.js```.
+
+```JavaScript
+// Instantiate the controller
+var LandingPage = function(){};
+
+// Extend the base controller
+util.inherits(LandingPage, pb.BaseController);
+
+// Define the content to be rendered
+LandingPage.prototype.render = function(cb) {
+    var output = {
+        content_type: 'text/html',
+        code: 200
+    };
+    this.ts.load('landing_page', function(error, result) {
+        output.content = result;
+        cb(output);
+    });
+};
+
+// Define the routes for the controller
+LandingPage.getRoutes = function(cb) {
+    var routes = [{
+        method: 'get',
+        path: "/",
+        auth_required: false,
+        content_type: 'text/html'
+    }];
+    cb(null, routes);
+};
+
+// Export the controller so it can be loaded into the application
+module.exports = LandingPage;
+```
