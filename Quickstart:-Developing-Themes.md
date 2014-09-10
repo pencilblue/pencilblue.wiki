@@ -159,3 +159,5 @@ If everything was set up correctly, the company plugins will have an *Install* b
 Under the *Themes* tab will be a select element showing the current active theme. Change this to *Company Website* and click the *Apply Theme* button.
 
 Open a new tab and navigate to the root of your website. The new landing page should be displayed.
+
+![Activated theme landing page](http://i.imgur.com/3sga1Gu.png)
