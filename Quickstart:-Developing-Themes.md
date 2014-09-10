@@ -134,3 +134,17 @@ LandingPage.getRoutes = function(cb) {
 // Export the controller so it can be loaded into the application
 module.exports = LandingPage;
 ```
+
+You'll notice that the *render* function of the controller is loading a template called "landing_page." We'll now need to create that template under ```/plugins/company/templates/landing_page.html```. We'll keep this simple too, for now.
+
+```HTML
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>^site_name^</title>
+    </head>
+    <body>
+        This will be a company website theme.
+    </body>
+</html>
+```
