@@ -161,3 +161,51 @@ Under the *Themes* tab will be a select element showing the current active theme
 Open a new tab and navigate to the root of your website. The new landing page should be displayed.
 
 ![Activated theme landing page](http://i.imgur.com/3sga1Gu.png)
+
+### Adding Custom Settings
+Themes are meant to be shells in which users put their own content, so we'll want to add some custom settings to our plugin that will drive content on the landing page. Update the *settings* portion of your *config.json* file with the following:
+
+```JSON
+"settings": [
+    {
+        "name": "landing_page_headline"
+        "value": ""
+    },
+    {
+        "name": "landing_page_subheader"
+        "value": ""
+    },
+],
+```
+
+Now let's create a jumbotron in the landing page that's populated with the headline and subheader. Modify ```/plugins/company/templates/landing_page.html``` to contain the following:
+
+```HTML
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>^site_name^</title>
+        
+        <link rel="stylesheet" type="text/css" href="^bootstrap_css_src^">
+        
+        <script type="text/javascript" src="^jquery_src^"></script>
+        <script type="text/javascript" src="^bootstrap_js_src^"></script>
+    </head>
+    <body>
+        <div class="jumbotron">
+            <div class="container">
+                <h1>^landing_page_headline^</h1>
+                <p>^landing_page_subheader^</p>
+            </div>
+        </div>
+    </body>
+</html>
+```
+
+You'll notice a few new directives being used, here's what they'll get replaced with:
+
+* ```^bootstrap_css_src^``` the url for Bootstrap's CSS (CDN, Bower, or custom)
+* ```^jquery_src^``` the url for the jQuery library
+* ```^bootstrap_js_src``` the url for Bootstrap's JavaScript
+* ```^landing_page_headline``` we'll make this load our headline setting
+* ```^landing_page_subheader``` we'll make this load our subheader setting
