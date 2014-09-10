@@ -1,3 +1,8 @@
+**Jump to:**
+
+* [The Localization Directive](#the-localization-directive)
+* [Adding Custom Localization to Your Plugins](#adding-custom-localization-to-your-plugins)
+
 Internet users speaks many languages and a top-tier content management has to be able to support any language you might throw at it. Because of this, we built PencilBlue, from the ground up, to be localizable. Any static content on your site can be easily set up to work in multiple languages.
 
 Localization is automatically driven by the user's preferred language in their browser. As long as a matching language definition exists, that language will be displayed in the user's browser.
@@ -42,4 +47,4 @@ A plugin localization JSON consists of localization keys and their values. Here'
 }
 ```
 
-The localization files of plugins are automatically merged into PencilBlue's localization service on startup. Keys are given the [same hierarchy as templates](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-HTML-Templates#hierarchical-loading-of-templates). You can place a custom localization in any HTML template with the same ```^loc_[localization_key]^``` directive used for PencilBlue's default localization keys.
+The localization files of plugins are automatically merged into PencilBlue's localization service on startup. Keys are overridden with the [same hierarchy as templates](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-HTML-Templates#hierarchical-loading-of-templates). You can place a custom localization in any HTML template with the same ```^loc_[localization_key]^``` directive used for PencilBlue's default localization keys.
