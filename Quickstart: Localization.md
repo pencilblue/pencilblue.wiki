@@ -29,7 +29,7 @@ Center
 ### Adding Custom Localization to Your Plugins
 Any plugin can define it's own localization keys and values in any number of languages. To add a language to a plugin, place a JSON file in the plugin's ```/public/localization/``` folder. For example, the US English localization file for the Portfolio plugin is located at ```/plugins/portfolio/public/localization/en-us.json```.
 
-A plugin localization JSON consists of localization keys and their values. Here's the content of Portfolio theme's US English localization file:
+A plugin localization JSON consists of localization keys and their values. Here's the content of the Portfolio theme's US English localization file:
 
 ```JSON
 {
