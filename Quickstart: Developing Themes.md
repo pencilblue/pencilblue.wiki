@@ -153,3 +153,9 @@ You'll see that the *title* tag contains the global directive of ```^site_name^`
 
 ### Installing and Activating Your Theme
 In order for the new theme to be used by PencilBlue, it must first be installed and set as the active theme in the admin section. In a browser, navigate to your site's /admin directory, log in, and navigate to *Plugins->Manage*.
+
+If everything was set up correctly, the company plugins will have an *Install* button available. If not, look at the details of the plugin to see what went wrong. Install the plugin and, once the installation is complete, navigate to *Plugins->Themes*.
+
+Under the *Themes* tab will be a select element showing the current active theme. Change this to *Company Website* and click the *Apply Theme* button.
+
+Open a new tab and navigate to the root of your website. The new landing page should be displayed.
