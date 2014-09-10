@@ -106,7 +106,7 @@ module.exports = Company;
 We'll be adding more to the *details.json* file later, but for now the minimum requirements will do.
 
 ### Build a Custom Page
-Many themes are tailored to a certain niche of website and offer the creation and management of pages that are expected of their genre. The home page of one theme might be a blog feed, like the default PencilBlue theme, while another might be a landing page with information on a compan. For the latter type, the root route of PencilBlue must be overridden with a landing page controller.
+Many themes are tailored to a certain niche of website and offer the creation and management of pages that are expected of their genre. The home page of one theme might be a blog feed, like the default PencilBlue theme, while another might be a landing page with information on a company. For the latter type, the root route of PencilBlue must be overridden with a landing page controller.
 
 Following the steps from the [controllers quickstart](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Controllers#putting-it-all-together), we'll start by creating a basic controller for the landing page at ```/plugins/company/controllers/landing_page.js```.
 
