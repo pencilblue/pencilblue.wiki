@@ -5,6 +5,7 @@
 * [Controllers](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Controllers)
 * [Plugins](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Plugins)
 * [Localization](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Localization)
+* [Developing Themes](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Developing-Themes)
 
 # Other Links
 * [Tutorial articles](https://pencilblue.org/section/tutorials)
