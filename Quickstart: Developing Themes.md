@@ -243,3 +243,8 @@ We'll need to uninstall and reinstall our plugins for the setting fields to be l
 Navigate back to the manage plugins page and click the *Settings* button for the Company Website plugin. You'll be brought to a page with a form containing fields for the headline and subheading settings. Set them to whatever you want and click *Save*. Now when you navigate to the main page of your site, you'll see your custom settings populating a jumbotron.
 
 ![Landing page with jumbotron](http://i.imgur.com/RWVLFEs.png)
+
+### Next Steps
+This is obviously just the beginning steps to creating a theme, but the concepts here cover most of the core actions needed to create pages and settings. To see how more complicated themes are put together, look at the [Portfolio](https://github.com/pencilblue/pencilblue/tree/master/plugins/portfolio) and [Devblog](https://github.com/pencilblue/devblog-pencilblue) themes.
+
+If you have any questions, reach out to us on Twitter at [@GetPencilBlue](http://twitter.com/getpencilblue) or on our [subreddit](http://reddit.com/r/pencilblue).
