@@ -128,3 +128,4 @@ Other plugin types are covered in their respective quickstart sections:
 
 * [HTML Templates](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-HTML-Templates)
 * [Controllers](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Controllers)
+* [Localization](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Localization)
