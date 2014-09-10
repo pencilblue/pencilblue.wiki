@@ -241,3 +241,5 @@ LandingPage.prototype.render = function(cb) {
 We'll need to uninstall and reinstall our plugins for the setting fields to be loaded into PencilBlue. Log back in to the admin section and navigate to *Plugins->Manage*. Click the dropdown arrow next to the *Settings* button for the Company Website plugin and select uninstall. Once the uninstall is complete, reinstall the plugin then go back to the themes page and re-apply Company Website as the active theme.
 
 Navigate back to the manage plugins page and click the *Settings* button for the Company Website plugin. You'll be brought to a page with a form containing fields for the headline and subheading settings. Set them to whatever you want and click *Save*. Now when you navigate to the main page of your site, you'll see your custom settings populating a jumbotron.
+
+![Landing page with jumbotron](http://i.imgur.com/RWVLFEs.png)
