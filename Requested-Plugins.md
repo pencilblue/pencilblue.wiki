@@ -39,6 +39,8 @@ Existing functionality
 * [Google Adsense](https://github.com/pencilblue/adsense-pencilblue)
 * [Event Calendar](https://github.com/pencilblue/calendar-pencilblue)
 * [Chartbeat Analytics](https://github.com/pencilblue/chartbeat-pencilblue)
+* [Amazon S3 Media](https://github.com/pencilblue/s3-pencilblue)
+* [Dropbox Media](https://github.com/pencilblue/dropbox-pencilblue)
 
 On the roadmap
 --------------
@@ -51,7 +53,6 @@ On the roadmap
 * MailChimp
 * Contactology
 * Adzerk
-* Amazon S3 Media Upload
 * Broken Link Checker
 * Disable Comments on Individual Articles
 * Social Buttons in Articles
