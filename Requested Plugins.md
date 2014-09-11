@@ -33,7 +33,8 @@ Existing functionality
 
 * SEO
 * Caching
-* Responsive Themes
+* Portfolio theme
+* [Devblog theme](https://github.com/pencilblue/devblog-pencilblue)
 * Google Analytics
 * Google XML Sitemaps
 * [Google Adsense](https://github.com/pencilblue/adsense-pencilblue)
