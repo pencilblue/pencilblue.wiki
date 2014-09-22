@@ -40,7 +40,7 @@ Once the installation is complete cd to the *pencilblue* directory and open *con
 
 Add the following authentication element to the ```"db"``` section of *config.json*:
 
-```JSON
+```
 "authentication": {
     "un": "[your database username]",
     "pw": "[your database password]",
