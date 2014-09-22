@@ -12,3 +12,6 @@ Here you'll find links to tutorials that will teach you how to accomplish indivi
 * [Plugins](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Plugins)
 * [Localization](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Localization)
 * [Developing Themes](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Developing-Themes)
+
+### Cloud Hosting
+* [Heroku and Compose](https://github.com/pencilblue/pencilblue/wiki/Cloud-Hosting:-Heroku-and-Compose)
