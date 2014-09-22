@@ -7,8 +7,8 @@
 * [Localization](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Localization)
 * [Developing Themes](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Developing-Themes)
 
-# Cloud Quickstart
-* [Heroku and Compose](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Heroku-and-Compose)
+# Cloud Hosting
+* [Heroku and Compose](https://github.com/pencilblue/pencilblue/wiki/Cloud-Hosting:-Heroku-and-Compose)
 
 # Other Links
 * [Tutorial articles](https://pencilblue.org/section/tutorials)
