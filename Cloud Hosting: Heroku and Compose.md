@@ -10,7 +10,7 @@ Go to [Compose](http://compose.io) and register for a free account. After regist
 
 From your new database's management screen, click the "add a database user" link. Fill in a username and password for the database user and click "Add user." Now you'll have credentials for PencilBlue to connect to your Compose database and configure it for use.
 
-From your database management screen, click on "connect directly to your database" and copy the Mongo URI code and paste it into a text editor. Remove '<user>:<password>@' from the URI, since PencilBlue will handle authentication directly. Your URI should look something like this: ```mongodb:/kahana.mongohq.com:10000/pbherokudemo```.
+From your database management screen, click on "connect directly to your database" and copy the Mongo URI code and paste it into a text editor. Remove '<user>:<password>@' from the URI, since PencilBlue will handle authentication directly and add a forward slash at the end. Your URI should look something like this: ```mongodb:/kahana.mongohq.com:10000/pbherokudemo/```.
 
 ### Naming your Heroku URL/Domain
 
