@@ -43,7 +43,7 @@ Add the following authentication element to the ```"db"``` section of *config.js
 ```
 "authentication": {
     "un": "[your database username]",
-    "pw": "[your database password]",
+    "pw": "[your database password]"
 },
 ```
 
