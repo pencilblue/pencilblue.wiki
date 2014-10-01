@@ -118,4 +118,16 @@ When the process is complete, your PencilBlue site should be up at [your app nam
 
 If you want your PencilBlue site to live at a domain other than mybluemix.net, then you'll need to add your domain to the app.
 
-(To be continued...)
+From your Bluemix dashboard, open the organization dropdown (the sitemap icon) in the top left and click "Manage Organizations". Go to the *Domains* tab and add your custom domain.
+
+Change your domain's DNS settings to have a CNAME record pointing to [your app name].mybluemix.net. Your website should be up and running on the new URL.
+
+### Troubleshooting
+
+If your application fails to launch check the logs with cf.
+
+```shell
+cf logs [your app name]
+```
+
+The most common errors are invalid JSON in the config file or incorrect MongoDB credentials.
