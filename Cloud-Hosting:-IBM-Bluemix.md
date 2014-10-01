@@ -52,7 +52,7 @@ Add the following authentication element to the ```"db"``` section of *config.js
 },
 ```
 
-You're *config.json* file should now look something like this:
+Your *config.json* file should now look something like this:
 
 ```JSON
 {
