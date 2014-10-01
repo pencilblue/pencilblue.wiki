@@ -8,6 +8,7 @@
 * [Developing Themes](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Developing-Themes)
 
 # Cloud Hosting
+* [IBM Bluemix](https://github.com/pencilblue/pencilblue/wiki/Cloud-Hosting:-IBM-Bluemix)
 * [Heroku and Compose](https://github.com/pencilblue/pencilblue/wiki/Cloud-Hosting:-Heroku-and-Compose)
 
 # Other Links
