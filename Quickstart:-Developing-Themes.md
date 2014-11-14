@@ -20,7 +20,6 @@ For this quickstart, we'll be creating the landing page for a theme called "Comp
     "name": "Company Website",
     "description": "A company website theme example.",
     "version": "0.0.1",
-    "icon": "/imgs/sample.ico",
     "author": {
         "name": "John Doe",
         "email": "john.doe@customdev.com",
@@ -52,7 +51,7 @@ For this quickstart, we'll be creating the landing page for a theme called "Comp
 The next thing we'll need to create is the main module file listed in *details.json*. Create ```/plugins/company/company.js``` and add the following code:
 
 ```JavaScript
-function CompanyWebsite(){}
+function Company(){}
 
 /**
  * Called when the application is being installed for the first time.
