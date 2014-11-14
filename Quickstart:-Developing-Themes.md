@@ -20,6 +20,7 @@ For this quickstart, we'll be creating the landing page for a theme called "Comp
     "name": "Company Website",
     "description": "A company website theme example.",
     "version": "0.0.1",
+    "icon": "/imgs/sample.ico",
     "author": {
         "name": "John Doe",
         "email": "john.doe@customdev.com",
