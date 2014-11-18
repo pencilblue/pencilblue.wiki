@@ -23,7 +23,7 @@ Top 20
 |[Pinterest Pin It Button For Images](http://wordpress.org/plugins/pinterest-pin-it-button-for-images/)|Adds a "Pin It" button on images|
 |[Meta Slider](https://wordpress.org/plugins/ml-slider/)|Slideshow plugin|
 |[WP to Twitter](https://wordpress.org/plugins/wp-to-twitter/)|Auto share posts on Twitter|
-|[Disqus](https://wordpress.org/plugins/disqus-comment-system/)|Disqus commenting system|
+|[Disqus](https://wordpress.org/plugins/disqus-comment-system/)|Disqus commenting system|[Completed](https://github.com/pencilblue/disqus-pencilblue)|
 |[Duplicate Post](https://wordpress.org/plugins/duplicate-post/)|Copy a post|
 |[WP RSS Multi Importer](https://wordpress.org/plugins/wp-rss-multi-importer/)|Aggregate RSS feeds and display them|
 
