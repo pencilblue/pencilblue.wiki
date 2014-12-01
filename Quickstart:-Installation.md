@@ -34,7 +34,7 @@
 ### Download and install MongoDB
 The easiest way to install MongoDB on Mac is through [Homebrew](brew.sh). If you want to install it manually, MongoDB provides instructions [here](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x).
 
-1. If you don't have Homebrew installed, open a terminal window and run ```ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"```
+1. If you don't have Homebrew installed, open a terminal window and run ```ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"```
 2. In the terminal, run ```brew install mongodb```
 
 ### Install the PencilBlue command-line interface tool
