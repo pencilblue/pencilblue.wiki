@@ -11,7 +11,7 @@ The config.json file allows you to modify the core application settings for Penc
 |-------------|-----------|
 |siteName|The name of your site that will display in page titles.|
 |siteRoot|The main URL of your site (e.g., http://pencilblue.org).|
-|siteIP|The IP address of your site. This can also be localhost or your domain, depending on the installation.|
+|siteIP|The IP address that the HTTP server(s) will bind to.|
 |log_level|The amount of console output PencilBlue will generate (info, debug, silly).|
 |db|The database settings, including type, server URLs, database name, and the write concern. This doesn't need to be changed on localhost installations.|
 |cache|Turns on and off the cache and sets whether Redis or FakeRedis is used.|
