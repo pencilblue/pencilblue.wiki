@@ -22,8 +22,8 @@
 
 ### Install and Run PencilBlue
 1. Once pencilblue-cli is installed, in the git bash window (Start Menu -> Git -> Git Bash), cd to the directory that you want the PencilBlue directory to install to.
-2. Run ```pencilblue install [directory]``` where directory is the name of the folder you want PencilBlue to be installed to. Follow the instructions.
-3. cd to the directory you installed PencilBlue to and run ```pencilblue start```
+2. Run ```pbctrl install [directory]``` where directory is the name of the folder you want PencilBlue to be installed to. Follow the instructions.
+3. cd to the directory you installed PencilBlue to and run ```pbctrl start```
 4. You should now be able to navigate to your install of PencilBlue through the URL you specified in the install.
 
 # ![](http://i.imgur.com/bnQ2lN3.png?1) Mac Installation
@@ -70,6 +70,6 @@ The easiest way to install MongoDB on Mac is through [Homebrew](brew.sh). If you
 
 ### Install and Run PencilBlue
 1. Once pencilblue-cli is installed, in the terminal, cd to the directory that you want the PencilBlue directory to install to.
-2. Run ```pencilblue install [directory]``` where directory is the name of the folder you want PencilBlue to be installed to. Follow the instructions.
-3. cd to the directory you installed PencilBlue to and run ```pencilblue start```
+2. Run ```pbctrl install [directory]``` where directory is the name of the folder you want PencilBlue to be installed to. Follow the instructions.
+3. cd to the directory you installed PencilBlue to and run ```pbctrl start```
 4. You should now be able to navigate to your install of PencilBlue through the URL you specified in the install.
