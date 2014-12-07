@@ -105,7 +105,7 @@ In this example, the template service will automatically replace ```^user_name^`
 AdminIndexController.prototype.render = function(cb) {
     this.ts.registerLocal('user_name', function(flag, cb) {
         var randomInt = parseInt(Math.random() * 100);
-        cb(randomInt < 50 ? 'Dude' : 'Chico');
+        cb(null, randomInt < 50 ? 'Dude' : 'Chico');
     });
     this.ts.load('admin/index', function(error, result) {
         cb({content: result});
@@ -114,6 +114,26 @@ AdminIndexController.prototype.render = function(cb) {
 ```
 
 In this example, whenever the template service runs into ```^user_name^``` it will generate a random number and return a name based on the value.
+
+Sometimes it is necessary to pass pre-formatted HTML to the template service through a directive.  By default, the template service encode the values that are passed back.  To instruct the template service not to encode a value you must wrap the value in a ```TemplateValue```.  The documentation for the prototype can be found [here](http://pencilblue.github.io/classes/TemplateValue.html).
+
+```JavaScript
+AdminIndexController.prototype.render = function(cb) {
+    this.ts.registerLocal('sample_code', function(flag, cb) {
+        
+        //the function is serialized so it can be viewed as HTML
+        var exampleFunction = function(i) {
+            return i + 10;
+        };
+        var content = '<pre>' + exampleFunction.toString() + '</pre>';
+        cb(null, new pb.TemplateValue(content, false));
+    });
+    this.ts.load('admin/index', function(error, result) {
+        cb({content: result});
+    });
+};
+```
+The above example registers a custom directive *sample_code* that creates a function that is serialized and passed back to the template service.  The serialized function is wrapped in a ```pre``` tag to preserve formatting when viewed in the browser.  In the callback, we wrap the generated HTML snippet in a ```TemplateValue``` and specify ```false``` as the second parameter so that the template service knows not to HTML encode the value.  It is considered *trusted* content.  
 
 ### Hierarchical Loading of Templates
 PencilBlue utilizes a methodology of template loading by which plugins can easily override core template files. This means that a plugin can be written that consists of nothing more than a HTML template meant to override the layout of a page, by matching the core template's file structure. PencilBlue prioritizes templates in the following order:
