@@ -15,7 +15,7 @@ All plugins are stored in the ```/plugins``` directory, where they have their ow
 * Portfolio theme - a theme designed for portfolio and brand sites ```/plugins/portfolio```
 * Google Analytics - track site traffic with Google Analytics ```/plugins/ga```
 * WordPress importer - import your WordPress blog into PencilBlue ```/plugins/wp_import```
-* Sample plugin - an example plugin for developmer reference ```/plugins/sample```
+* Sample plugin - an example plugin for developer reference ```/plugins/sample```
 
 ### The details.json File
 Every plugin must have a *details.json* file in the root of its directory. This file describes the plugin to PencilBlue and defines settings to be used when the plugin is installed. Here are the common variables in a *details.json* file:
@@ -28,7 +28,7 @@ Every plugin must have a *details.json* file in the root of its directory. This 
 |version|The current version of the plugin.|
 |author|The creator of the plugin, including name, email, website, and individual contributors.|
 |settings|Settings for the plugin that will be changeable by the user. They are an array of objects with the setting name and default value.|
-|permissions|Routes for the plugins controllers that can only be accessed by users of a certain permission level or higher.|
+|permissions|Custom permission sets that can be assigned to the roles within PencilBlue.  Note: An admin is assumed to have all permissions.|
 |main_module|The main JavaScript file of the plugin. This file describes what the plugin will do on installation, removal, startup, and shutdown.|
 |theme|Settings for theme plugins, including changeable settings and content templates that can be used for individual articles and pages.|
 
@@ -97,7 +97,7 @@ GoogleAnalytics.onStartup = function(cb) {
 ### Adding a Service to a Plugin
 Plugins can offer services for use by themselves or other plugins. Services allow for the repeated use of common functions without having to duplicate code in every plugin performing the same actions.
 
-All services reside in the ```/services``` folder of the plugin. All services must have an *init* function. This function will be called by PencilBlue when it loads the plugin into the system. The *init* function doesn't need to contain any functionality, but it must be there.
+All services reside in the ```/services``` folder of the plugin. All services must have an *init* function. This function will be called by PencilBlue when it loads the plugin into the system. The *init* function doesn't need to contain any functionality, but it must be there and the callback must provide TRUE as the second parameter or the service will be discarded by the plugin framework.
 
 In this example, the sample plugin initializes its TextCreator service.
 
@@ -112,7 +112,7 @@ TextCreaterService.init = function(cb) {
 };
 ```
 
-After you've initialized the service, you can create any function you want tied to that service. The service will be retrievable through the plugin service's [*getService* function](https://github.com/pencilblue/pencilblue/blob/master/include/service/entities/plugin_service.js#L1263). In this example, we retrieve the sample plugin's TextCreatorService and call its *getText* function.
+After you've initialized the service, you can create any function you want tied to that service. The service will be retrievable through the plugin service's [*getService* function](https://github.com/pencilblue/pencilblue/blob/master/include/service/entities/plugin_service.js#L1263). In this example, we retrieve the sample plugin's TextCreatorService and call its *getText* function.  The first parameter is the name of the service and the second is the uid of the plugin that owns it.
 
 ```JavaScript
 // Retrieve the object from /services/text_creator.js in the sample plugin
