@@ -45,6 +45,7 @@ The command service is built on top of the service registry.  The command servic
 We explain the above in order to provide an understanding for why other technologies become necessary for production deployments.  For each of the 4 services mentioned above PencilBlue comes with multiple *providers* in order to support as many configurations as possible.  In addition, the plugin framework allows developers to build there own implementations of these services should the out of the box options not fit their needs.  In some cases we have already done that.  Below we have outlined the options available for each service.
 
 *Current as of 12/7/2014*
+
 **Media Service:**
 * File System (default)
 * Mongo GridFS
