@@ -172,7 +172,7 @@ Open a new tab and navigate to the root of your website. The new landing page sh
 ![Activated theme landing page](http://i.imgur.com/3sga1Gu.png)
 
 ### Adding Custom Settings
-Themes are meant to be shells in which users put their own content, so we'll want to add some custom settings to our plugin that will drive content on the landing page. Update the *settings* portion of your *config.json* file with the following:
+Themes are meant to be shells in which users put their own content, so we'll want to add some custom settings to our plugin that will drive content on the landing page. Update the *settings* portion of your *details.json* file with the following:
 
 ```JSON
 "settings": [
