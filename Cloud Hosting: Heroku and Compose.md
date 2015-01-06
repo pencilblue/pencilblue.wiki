@@ -27,7 +27,7 @@ Enter the following when prompted (replace items in brackets with your own conte
 ```
 site name: [your site's name]
 site root: [your site's URL]
-site IP: [your site's URL]
+site IP: 0.0.0.0
 site port: 8080
 MongoDB URL: [your Mongo URI code]
 database name: [your Compose database name]
@@ -53,7 +53,7 @@ You're *config.json* file should now look something like this:
 {
     "siteName": "PencilBlue Heroku and MongoHQ Demo",
     "siteRoot": "http://pbherokudemo.herokuapp.com",
-    "siteIP": "pbherokudemo.herokuapp.com",
+    "siteIP": "0.0.0.0",
     "log_level": "info",
     "db": {
         "type": "mongo",
