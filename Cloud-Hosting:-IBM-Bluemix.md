@@ -32,7 +32,7 @@ Enter the following when prompted (replace items in brackets with your own conte
 ```
 site name: [your site's name]
 site root: [your site's URL]
-site IP: [your site's URL]
+site IP: 0.0.0.0
 site port: 8080
 MongoDB URL: [your edited MongoDB url from Bluemix]
 database name: [your db variable from Bluemix]
@@ -58,7 +58,7 @@ Your *config.json* file should now look something like this:
 {
     "siteName": "PencilBlue Bluemix Demo",
     "siteRoot": "http://pbbluemixdemo.mybluemix.net",
-    "siteIP": "pbbluemixdemo.mybluemix.net",
+    "siteIP": "0.0.0.0",
     "log_level": "info",
     "db": {
         "type": "mongo",
