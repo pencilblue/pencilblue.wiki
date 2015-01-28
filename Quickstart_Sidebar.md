@@ -9,6 +9,7 @@
 
 # Cloud Hosting
 * [IBM Bluemix](https://github.com/pencilblue/pencilblue/wiki/Cloud-Hosting:-IBM-Bluemix)
+* [OpenShift by Red Hat](http://connorhindley.com/2014/11/25/pencilblue-on-openshift/)
 * [Heroku and Compose](https://github.com/pencilblue/pencilblue/wiki/Cloud-Hosting:-Heroku-and-Compose)
 
 # Other Links
