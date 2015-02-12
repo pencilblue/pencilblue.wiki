@@ -25,6 +25,8 @@ Every plugin must have a *details.json* file in the root of its directory. This 
 |uid|The unique ID of the plugin. This should be the same as the name of the plugin's folder.|
 |name|The name of the plugin to be displayed to the user.|
 |description|The description of what the plugin does.|
+|icon|The path to the fav icon.  The path should be relative to the *public* folder for your plugin|
+|pb_version|The [semantic version expression](https://github.com/npm/node-semver) that indicates which versions of PencilBlue will work with the plugin|
 |version|The current version of the plugin.|
 |author|The creator of the plugin, including name, email, website, and individual contributors.|
 |settings|Settings for the plugin that will be changeable by the user. They are an array of objects with the setting name and default value.|
