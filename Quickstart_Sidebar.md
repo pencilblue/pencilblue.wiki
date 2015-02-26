@@ -6,6 +6,7 @@
 * [Plugins](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Plugins)
 * [Localization](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Localization)
 * [Developing Themes](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Developing-Themes)
+* [Custom Objects](https://pencilblue.org/article/working-with-custom-objects-20150226)
 
 # Cloud Hosting
 * [IBM Bluemix](https://github.com/pencilblue/pencilblue/wiki/Cloud-Hosting:-IBM-Bluemix)
