@@ -36,9 +36,9 @@ Do you want to install Bower components: N
 
 ### Prepare PencilBlue for Heroku
 
-Once the installation is complete cd to the *pencilblue* directory and open *config.json*. Remove the line ```"sitePort": 8080,``` since Heroku will assign a port number and PencilBlue will automatically pick it up.
+Once the installation is complete cd to the *pencilblue* directory and open *config.js*. Remove the line ```"sitePort": 8080,``` since Heroku will assign a port number and PencilBlue will automatically pick it up.
 
-Add the following authentication element to the ```"db"``` section of *config.json*:
+Add the following authentication element to the ```"db"``` section of *config.js*:
 
 ```
 "authentication": {
@@ -47,13 +47,12 @@ Add the following authentication element to the ```"db"``` section of *config.js
 },
 ```
 
-You're *config.json* file should now look something like this:
+You're *config.js* file should now look something like this:
 
 ```JSON
-{
+module.exports = {
     "siteName": "PencilBlue Heroku and MongoHQ Demo",
     "siteRoot": "http://pbherokudemo.herokuapp.com",
-    "siteIP": "0.0.0.0",
     "log_level": "info",
     "db": {
         "type": "mongo",
@@ -85,7 +84,8 @@ You're *config.json* file should now look something like this:
             "use_memory": true,
             "use_cache": false
         }
-    }
+    },
+    "siteIP": "0.0.0.0"
 }
 ```
 
@@ -137,6 +137,6 @@ Walk through the steps of this quickstart guide and see if you missed one. If th
 
 ### Use your own domain (optional)
 
-Go back to the Heroku website and access your application. Under *Settings* is a *Domains* section. Add your custom domain, that you used in *config.json*, to the list and save.
+Go back to the Heroku website and access your application. Under *Settings* is a *Domains* section. Add your custom domain, that you used in *config.js*, to the list and save.
 
 Change your domain's DNS settings to have a CNAME record pointing to [app name].herokuapp.com. Your website should be up and running on the new URL.
