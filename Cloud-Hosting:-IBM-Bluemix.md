@@ -41,9 +41,9 @@ Do you want to install Bower components: N
 
 ### Prepare PencilBlue for Bluemix
 
-Once the installation is complete cd to the *pencilblue* directory and open *config.json*. Remove the line ```"sitePort": 8080,``` since Bluemix will assign a port number and PencilBlue will automatically pick it up.
+Once the installation is complete cd to the *pencilblue* directory and open *config.js*. Remove the line ```"sitePort": 8080,``` since Bluemix will assign a port number and PencilBlue will automatically pick it up.
 
-Add the following authentication element to the ```"db"``` section of *config.json*:
+Add the following authentication element to the ```"db"``` section of *config.js*:
 
 ```
 "authentication": {
@@ -52,13 +52,12 @@ Add the following authentication element to the ```"db"``` section of *config.js
 },
 ```
 
-Your *config.json* file should now look something like this:
+Your *config.js* file should now look something like this:
 
-```JSON
-{
+```JavaScript
+module.exports = {
     "siteName": "PencilBlue Bluemix Demo",
     "siteRoot": "http://pbbluemixdemo.mybluemix.net",
-    "siteIP": "0.0.0.0",
     "log_level": "info",
     "db": {
         "type": "mongo",
@@ -90,7 +89,8 @@ Your *config.json* file should now look something like this:
             "use_memory": true,
             "use_cache": false
         }
-    }
+    },
+    "siteIP": "0.0.0.0"
 }
 ```
 
