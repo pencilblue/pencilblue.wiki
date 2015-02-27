@@ -49,7 +49,7 @@ Add the following authentication element to the ```"db"``` section of *config.js
 
 You're *config.js* file should now look something like this:
 
-```JSON
+```JavaScript
 module.exports = {
     "siteName": "PencilBlue Heroku and MongoHQ Demo",
     "siteRoot": "http://pbherokudemo.herokuapp.com",
