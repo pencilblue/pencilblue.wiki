@@ -118,9 +118,10 @@ After you've initialized the service, you can create any function you want tied 
 
 ```JavaScript
 // Retrieve the object from /services/text_creator.js in the sample plugin
-var textCreator = pb.plugins.getService('text_creator', 'sample');
+var TextCreator = pb.plugins.getService('text_creator', 'sample');
 
-textCreator.getText(function(err, text) {
+var instance = new TextCreator();
+instance.getText(function(err, text) {
     ...
 });
 ```
