@@ -13,19 +13,28 @@ On top of traditional MVC structure, PencilBlue HTML templates also utilize a hi
 The PencilBlue [template service](https://github.com/pencilblue/pencilblue/blob/master/include/service/entities/template_service.js), located at ```/include/service/entities/template_service.js```, loads HTML templates into controllers and overwrites directives with the proper content. If we want to load a template located at ```/templates/admin/index.html``` and output its raw content, we would use the following code in a controller:
 
 ```JavaScript
-// Instantiate the controller
-function AdminIndexController(){};
+module.exports = function(pb) {
+  
+  //PB dependencies
+  var util           = pb.util;
+  var BaseController = pb.BaseController;
 
-// AdminIndexController inherits the PencilBlue base controller
-util.inherits(AdminIndexController, pb.BaseController);
+  // Instantiate the controller & inherit from the PencilBlue base controller
+  function AdminIndexController(){};
+  util.inherits(AdminIndexController, BaseController);
 
-// The render function is called by the router to render the page
-AdminIndexController.prototype.render = function(cb) {
+  // The render function is called by the router to render the page.
+  AdminIndexController.prototype.render = function(cb) {
+
     // The template service is located at this.ts in BaseController
+    this.setPageName('Admin Home');
     this.ts.load('admin/index', function(error, result) {
         // Call the callback function with content set to the result of the template loading
         cb({content: result});
     });
+  };
+
+  return AdminIndexController;
 };
 ```
 
