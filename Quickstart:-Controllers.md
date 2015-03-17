@@ -13,44 +13,55 @@ The PencilBlue base controller, located at ```/controllers/base_controller.js```
 The following JavaScript code defines a new controller prototype and has it extend BaseController.
 
 ```JavaScript
-function MyController(){};
+module.exports = function(pb) {
 
-// Extend the base controller
-util.inherits(MyController, pb.BaseController);
+  //PB dependencies
+  var util           = pb.util;
+  var BaseController = pb.BaseController;
 
-module.exports = MyController;
+  // declare the controller & extend form the base controller
+  function MyController(){};
+  util.inherits(MyController, BaseController);
+
+  return MyController;
+};
 ```
 
 ### Rendering Pages
-When an incoming request's HTTP verb and URL match that of a registered controller, the RequestHandler will instantiate the controller and initialize it by calling the ```init``` function.  The RequestHandler will then proceed to call either the function that matches the specified handler or the ```render``` function by default. The handler function will always be passed a single parameter of a callback function to return the content to be rendered, including HTML header information like content-type and status code.
+When an incoming request's HTTP verb and URL match that of a registered controller, the RequestHandler will instantiate the controller and initialize it by calling the ```init``` function.  If extending from the base controller, a default implementation of ```init``` is provided for you.  It will set accessors for the template service, localization service, the request handle, and the response handle.  The RequestHandler will then proceed to call either the function that matches the specified _handler_ or the ```render``` function by default. The handler function will always be passed a single parameter of a callback function to return the content to be rendered, including HTML header information like content-type and status code.
 
 The following Javascript declares a controller that returns a string as an HTML output with the render function.
 
 ```JavaScript
-function MyController(){};
+module.exports = function(pb) {
 
-// Extend the base controller
-util.inherits(MyController, pb.BaseController);
+  //PB dependencies
+  var util      = pb.util;
+  var BaseController = pb.BaseController;
 
-MyController.prototype.render = function(cb) {
+  // declare controller and extend from the base controller
+  function MyController(){};
+  util.inherits(MyController, pb.BaseController);
+
+  MyController.prototype.render = function(cb) {
     var output = {
         content_type: 'text/html',
         code: 200,
         content: '<h1>Hello, World</h1>'
     };
     cb(output);
-};
+  };
 ```
 
 Very few pages are going to render hardcoded strings. Most of them will load a HTML template with the template service, like in the following example.
 
 ```JavaScript
-function MyController(){};
+module.exports = function(pb) {
 
-// Extend the base controller
-util.inherits(MyController, pb.BaseController);
+  function MyController(){};
+  util.inherits(MyController, pb.BaseController);
 
-MyController.prototype.render = function(cb) {
+  MyController.prototype.render = function(cb) {
     var output = {
         content_type: 'text/html',
         code: 200
@@ -59,7 +70,7 @@ MyController.prototype.render = function(cb) {
         output.content = result;
         cb(output);
     });
-};
+  };
 ```
 
 ### Registering Routes
@@ -127,14 +138,22 @@ MyController.getRoutes = function(cb) {
 With all the pieces in place, a basic but complete controller might look like the following example.
 
 ```JavaScript
-// Instantiate the controller
-function MyController(){};
+module.exports = function(pb) {
 
-// Extend the base controller
-util.inherits(MyController, pb.BaseController);
+  //PB dependencies
+  var util = pb.util;
+  var BaseController = pb.BaseController;
 
-// Define the content to be rendered
-MyController.prototype.helloWord = function(cb) {
+  // Instantiate the controller & extend the base controller
+  function MyController(){};
+  util.inherits(MyController, pb.BaseController);
+
+  /**
+   * Renders a HTML page from the hello_world template
+   * @method hellWorld
+   * @param {Function} cb
+   */
+  MyController.prototype.helloWorld = function(cb) {
     var output = {
 
         //specify the content here or when you declare the route
@@ -145,10 +164,17 @@ MyController.prototype.helloWord = function(cb) {
         output.content = result;
         cb(output);
     });
-};
+  };
 
-// Define the routes for the controller
-MyController.getRoutes = function(cb) {
+  /**
+   * Define the routes for the controller
+   * @static
+   * @method getRoutes
+   * @param {Function} cb Takes two parameters.  The first an Error, if 
+   * occurred, and an array of objects describing the resources managed 
+   * by this controller
+   */
+  MyController.getRoutes = function(cb) {
     var routes = [{
         method: 'get',
         path: "/hello-world",
@@ -157,8 +183,9 @@ MyController.getRoutes = function(cb) {
         content_type: 'text/html'
     }];
     cb(null, routes);
-};
+  };
 
-// Export the controller so it can be loaded into the application
-module.exports = MyController;
+  // return the controller prototype so it can be loaded into the application
+  return MyController;
+};
 ```
