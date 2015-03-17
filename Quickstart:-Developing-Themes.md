@@ -54,55 +54,58 @@ For this quickstart, we'll be creating the landing page for a theme called "Comp
 The next thing we'll need to create is the main module file listed in *details.json*. Create ```/plugins/company/company.js``` and add the following code:
 
 ```JavaScript
-function Company(){}
+module.exports = function(pb) {
 
-/**
- * Called when the application is being installed for the first time.
- *
- * @param cb A callback that must be called upon completion.  cb(err, result).
- * The result is ignored
- */
-Company.onInstall = function(cb) {
+  function Company(){}
+
+  /**
+   * Called when the application is being installed for the first time.
+   *
+   * @param cb A callback that must be called upon completion.  cb(err, result).
+   * The result is ignored
+   */
+  Company.onInstall = function(cb) {
     cb(null, true);
-};
+  };
 
-/**
- * Called when the application is uninstalling this plugin.  The plugin should
- * make every effort to clean up any plugin-specific DB items or any in function
- * overrides it makes.
- *
- * @param cb A callback that must be called upon completion.  cb(err, result).
- * The result is ignored
- */
-Company.onUninstall = function(cb) {
+  /**
+   * Called when the application is uninstalling this plugin.  The plugin should
+   * make every effort to clean up any plugin-specific DB items or any in function
+   * overrides it makes.
+   *
+   * @param cb A callback that must be called upon completion.  cb(err, result).
+   * The result is ignored
+   */
+  Company.onUninstall = function(cb) {
     cb(null, true);
-};
+  };
 
-/**
- * Called when the application is starting up. The function is also called at
- * the end of a successful install. It is guaranteed that all core PB services
- * will be available including access to the core DB.
- *
- * @param cb A callback that must be called upon completion.  cb(err, result).
- * The result is ignored
- */
-Company.onStartup = function(cb) {
+  /**
+   * Called when the application is starting up. The function is also called at
+   * the end of a successful install. It is guaranteed that all core PB services
+   * will be available including access to the core DB.
+   *
+   * @param cb A callback that must be called upon completion.  cb(err, result).
+   * The result is ignored
+   */
+  Company.onStartup = function(cb) {
     cb(null, true);
-};
+  };
 
-/**
- * Called when the application is gracefully shutting down.  No guarantees are
- * provided for how much time will be provided the plugin to shut down.
- *
- * @param cb A callback that must be called upon completion.  cb(err, result).
- * The result is ignored
- */
-Company.onShutdown = function(cb) {
+  /**
+   * Called when the application is gracefully shutting down.  No guarantees are
+   * provided for how much time will be provided the plugin to shut down.
+   *
+   * @param cb A callback that must be called upon completion.  cb(err, result).
+   * The result is ignored
+   */
+  Company.onShutdown = function(cb) {
     cb(null, true);
-};
+  };
 
-//exports
-module.exports = Company;
+  //return the module prototype
+  return Company;
+};
 ```
 
 We'll be adding more to the *details.json* file later, but for now the minimum requirements will do.
@@ -113,14 +116,18 @@ Many themes are tailored to a certain niche of website and offer the creation an
 Following the steps from the [controllers quickstart](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Controllers#putting-it-all-together), we'll start by creating a basic controller for the landing page at ```/plugins/company/controllers/landing_page.js```.
 
 ```JavaScript
-// Instantiate the controller
-var LandingPage = function(){};
+module.exports = function(pb) {
 
-// Extend the base controller
-util.inherits(LandingPage, pb.BaseController);
+  //PB dependencies
+  var util           = pb.util;
+  var BaseController = pb.BaseController;
 
-// Define the content to be rendered
-LandingPage.prototype.render = function(cb) {
+  // Instantiate the controller & extend from the base controller
+  var LandingPage = function(){};
+  util.inherits(LandingPage, pb.BaseController);
+
+  // Define the content to be rendered
+  LandingPage.prototype.render = function(cb) {
     var output = {
         content_type: 'text/html',
         code: 200
@@ -129,10 +136,10 @@ LandingPage.prototype.render = function(cb) {
         output.content = result;
         cb(output);
     });
-};
+  };
 
-// Define the routes for the controller
-LandingPage.getRoutes = function(cb) {
+  // Define the routes for the controller
+  LandingPage.getRoutes = function(cb) {
     var routes = [{
         method: 'get',
         path: "/",
@@ -140,10 +147,11 @@ LandingPage.getRoutes = function(cb) {
         content_type: 'text/html'
     }];
     cb(null, routes);
-};
+  };
 
-// Export the controller so it can be loaded into the application
-module.exports = LandingPage;
+  //return the prototype
+  return LandingPage;
+};
 ```
 
 You'll notice that the *render* function of the controller is loading a template called "landing_page." We'll now need to create that template under ```/plugins/company/templates/landing_page.html```. We'll keep this simple too, for now.
@@ -224,6 +232,9 @@ You'll notice a few new directives being used, here's what they'll get replaced 
 Now let's modify the landing page controller to load our theme's settings and replace our custom directives with them. Change the *render* function in ```/plugins/company/controllers/landing_page.js``` to this:
 
 ```JavaScript
+//PB dependencies
+var PluginService = new pb.PluginService();
+
 LandingPage.prototype.render = function(cb) {
     // Allows us to call this.[whatever] from inside anonymous functions 
     var self = this;
@@ -233,9 +244,10 @@ LandingPage.prototype.render = function(cb) {
     };
     
     //Load the headline setting from the company plugin
-    pb.plugins.getSetting('landing_page_headline', 'company', function(err, headline) {
+    var pluginService = new PluginService();
+    pluginService.getSetting('landing_page_headline', 'company', function(err, headline) {
         //Load the subheader setting
-        pb.plugins.getSetting('landing_page_subheader', 'company', function(err, subheader) {
+        pluginService.getSetting('landing_page_subheader', 'company', function(err, subheader) {
             // Register the custom directives
             self.ts.registerLocal('landing_page_headline', headline);
             self.ts.registerLocal('landing_page_subheader', subheader);
