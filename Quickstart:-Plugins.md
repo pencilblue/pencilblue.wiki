@@ -47,8 +47,10 @@ Common actions on install and uninstall are creating and destroying custom objec
 In this example, the Adsense plugin, on install, creates the custom object that will hold the data needed to define ads.
 
 ```JavaScript
-// The following will happen when the plugin is installed
-Adsense.onInstall = function(cb) {
+module.exports = function(pb) {
+
+  // The following will happen when the plugin is installed
+  Adsense.onInstall = function(cb) {
     var self = this;
     // Create a new instance of the custom object service
     var cos = new pb.CustomObjectService();
@@ -66,7 +68,7 @@ Adsense.onInstall = function(cb) {
             cb(null, true);
         }
     });
-};
+  };
 ```
 
 In the following example, the Google Analytics plugin registers itself with the analytics manager on startup. It retrieves the *google_analytics_tracking_id* and *demographics_support* settings from the plugin settings defined in the *details.json* file, and returns the appropriate tracking script string to AnalyticsManager.
@@ -104,13 +106,18 @@ All services reside in the ```/services``` folder of the plugin. All services mu
 In this example, the sample plugin initializes its TextCreator service.
 
 ```JavaScript
-// Initialize the service object
-function TextCreaterService() {};
+module.exports = function(pb) {
 
-// This function will be called when PencilBlue loads the service
-TextCreaterService.init = function(cb) {
+  // Initialize the service object
+  function TextCreaterService() {};
+
+  // This function will be called when PencilBlue loads the service
+  TextCreaterService.init = function(cb) {
     pb.log.debug("TextCreaterService: Initialized");
     cb(null, true);
+  };
+
+  return TextCreatorService;
 };
 ```
 
@@ -118,7 +125,7 @@ After you've initialized the service, you can create any function you want tied 
 
 ```JavaScript
 // Retrieve the object from /services/text_creator.js in the sample plugin
-var TextCreator = pb.plugins.getService('text_creator', 'sample');
+var TextCreator = pb.PluginService.getService('text_creator', 'sample');
 
 var instance = new TextCreator();
 instance.getText(function(err, text) {
