@@ -69,6 +69,9 @@ module.exports = function(pb) {
         }
     });
   };
+
+  ...
+};
 ```
 
 In the following example, the Google Analytics plugin registers itself with the analytics manager on startup. It retrieves the *google_analytics_tracking_id* and *demographics_support* settings from the plugin settings defined in the *details.json* file, and returns the appropriate tracking script string to AnalyticsManager.
