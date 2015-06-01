@@ -57,6 +57,10 @@ The easiest way to install MongoDB on Mac is through [Homebrew](brew.sh). If you
 * Arch
  1. In a terminal, run ```pacman -S nodejs```
 
+### Install git
+1. In the browser, go to https://git-scm.com/downloads to download the latest version of git.
+2. Download the package and install for your flavor of Linux.
+
 ### Download and Install MongoDB
 * Ubuntu/Debian
  1. In a terminal, run ```sudo apt-get install mongodb```
