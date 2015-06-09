@@ -53,7 +53,9 @@ You're *config.js* file should now look something like this:
 module.exports = {
     "siteName": "PencilBlue Heroku and MongoHQ Demo",
     "siteRoot": "http://pbherokudemo.herokuapp.com",
-    "log_level": "info",
+    "logging": {
+      "level": "info"
+    },
     "db": {
         "type": "mongo",
         "servers": [
