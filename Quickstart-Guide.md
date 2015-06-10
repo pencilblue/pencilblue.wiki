@@ -16,5 +16,5 @@ Here you'll find links to tutorials that will teach you how to accomplish indivi
 
 ### Cloud Hosting
 * [IBM Bluemix](https://github.com/pencilblue/pencilblue/wiki/Cloud-Hosting:-IBM-Bluemix)
-* [OpenShift by Red Hat](http://connorhindley.com/2014/11/25/pencilblue-on-openshift/)
+* [OpenShift by Red Hat](https://hub.openshift.com/quickstarts/159-pencilblue)
 * [Heroku and Compose](https://github.com/pencilblue/pencilblue/wiki/Cloud-Hosting:-Heroku-and-Compose)
