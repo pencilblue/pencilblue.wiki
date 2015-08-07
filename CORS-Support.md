@@ -1,9 +1,15 @@
 The core of the platform does not provide a mechanism to control CORS at a global level.  Instead, the platform allows for developers to control which end-points are available to other domains by wildcarding routes.  It is our plan to include basic functionality in future releases.  
 
-Developers will need to create a controller for their plugin(s) that register the route patterns that should be provided for their CORS requests.  The real trick is to ensure that the *Access-Control-Allow-Origin* header is appropriately set for each end-point that will be shared across origins.
+Developers will need to create a controller for their plugin(s) that register the route patterns that should be provided for their CORS requests.  The real trick is to ensure that the *Access-Control-Allow-Origin* header is appropriately set for each end-point that will be shared across origins.  This will have to be in two places: 
+
+1. In a controller that will handle the OPTIONS request (Pre-flighted).  
+2. In the controller that renders your API end-point as a custom header as shown below.  This will only apply to the non-preflight requests.  However, it is a good idea to include in the end-point implementations that will be conered by the OPTIONS requests in the event other formats are used.
+
+A good resource to identify when the pre-flighted requests will be used can be found [here](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS).
 
 Here is the link to the [Gist](https://gist.github.com/brianhyder/de0abf069e566f36618d).
 
+The snippet of code below demonstrates how to include the access control header for incoming options requests.
 ```
 /*
     Copyright (C) 2015  PencilBlue, LLC
