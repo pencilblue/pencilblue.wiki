@@ -7,6 +7,7 @@
 * [Localization](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Localization)
 * [Developing Themes](https://github.com/pencilblue/pencilblue/wiki/Quickstart:-Developing-Themes)
 * [Custom Objects](https://pencilblue.org/article/working-with-custom-objects-20150226)
+* [CORS Support](https://github.com/pencilblue/pencilblue/wiki/CORS-Support)
 
 # Cloud Hosting
 * [IBM Bluemix](https://github.com/pencilblue/pencilblue/wiki/Cloud-Hosting:-IBM-Bluemix)
