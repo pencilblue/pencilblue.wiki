@@ -1,3 +1,6 @@
+### IN DESIGN
+***
+
 This documentation refers to the design that will be used to refactor the current navigation structures (sections, etc).  
 
 # Design approaches
