@@ -1,18 +1,18 @@
 #Enabling Multi-Tenancy
 
-The process of enabling multi-tenancy requires a small amount of prep work before changing the configuration  of your Pencilblue installation.  
+The process of enabling multi-tenancy requires a small amount of prep work before changing the configuration  of your PencilBlue installation.  
 
 ##Behaviors of Multi-Tenancy
 ###Sites
-A site in Multi-Tenancy behaves in a similar manner as previous, single-tenant versions of Pencilblue.  Each site is defined with a name and a hostname(www.example.com).  Sites will be in a state of active or inactive.  If a site is inactive, all front-end content will result in a 404 not found response however, the site's admin dashboard will still be accessable.  
+A site in Multi-Tenancy behaves in a similar manner as previous, single-tenant versions of PencilBlue.  Each site is defined with a name and a hostname(www.example.com).  Sites will be in a state of active or inactive.  If a site is inactive, all front-end content will result in a 404 not found response however, the site's admin dashboard will still be accessible.  
 
 ###Global Namespace
-The Global namespace of a multi-tenant Pencilblue system serves as an "admin dashboard only" site that is used to setup new pencilblue installations with multisite enabled as well as govern users (Administrators and Managing Editors), individual sites, plugins, and system wide settings.
+The Global namespace of a multi-tenant PencilBlue system serves as an "admin dashboard only" site that is used to setup new PencilBlue installations with multisite enabled as well as govern users (Administrators and Managing Editors), individual sites, plugins, and system wide settings.
 
 ###Plugins and Themes
 Plugins are installed on a site-by-site basis.  Plugins will behave the same way as in single tenant mode within the scope of a site.  The global namespace will have plugins available as well.  Any plugin installed in the global namespace is available for use to all sites without that particular plugin being installed on an individual site.  
 
-Example (S3 plugin):  The S3 plugin is used for storing and retrieving all media files via Amazon S3.  It is used by the media service in Pencilblue by setting a config variable called "mediaProvider" that is visible system wide.  S3 should be installed in the global namespace so that when the media service is called, it is using predefined settings set in the global namespace to manage media files.  
+Example (S3 plugin):  The S3 plugin is used for storing and retrieving all media files via Amazon S3.  It is used by the media service in PencilBlue by setting a config variable called ```mediaProvider``` that is visible system wide.  S3 should be installed in the global namespace so that when the media service is called, it is using predefined settings set in the global namespace to manage media files.  
 
 If a site requires different plugin settings in a plugin that is installed to the global namespace, an option to override that plugin within a particular site is provided.  
 
@@ -33,11 +33,11 @@ The process of setting up multi-tenancy should be a simple process whether you a
 Before you change your config to enable multi-tenancy you will need to setup a hostname (a domain or subdomain.  Example: "http://global.example.com") that points to your global site.  The default is "http://global.localhost:8080" (You can use Google Chrome without modifying your hosts file if you intend to use this hostname in your local development environment)
 
 ###Your Config
-At the bottom of the example config.js file below, you will find the "multisite" object that contains an "enabled" boolean flag and a field called "glboalRoot".  Set "enabled" to true and "globalRoot" to the hostname that you defined in the previous step.  Place your config.js file in the top directory of your application space and start your application server (assuming that your mongo and redis(not using fakeredis) servers are already running).  
+At the bottom of the example config.js file below, you will find the ```multisite``` object that contains an ```enabled``` boolean flag and a field called ```globalRoot```.  Set ```enabled``` to true and ```globalRoot``` to the hostname that you defined in the previous step.  Place your config.js file in the top directory of your application space and start your application server (assuming that your mongo and redis(not using fakeredis) servers are already running).  
 
 NOTE: If you are converting an existing single-tenant installation to use multi-tenancy, your data will be converted automatically in the following manner when you start your application server: 
 
-1. A new site will be automatically created using a name with the value of "siteName" from your config and a hostname with the value of "siteRoot" from your config.
+1. A new site will be automatically created using a name with the value of ```siteName``` from your config and a hostname with the value of ```siteRoot``` from your config.
 2. All of your Content Items (navigation, topics, pages, articles, media, comments, and custom objects), plugins, and users who are not administrators and managing editors will be assoicated with the newly created site.
 
 ```javascript
@@ -99,7 +99,7 @@ module.exports = {
 ##Setup Process
 NOTE: If you are converting an existing installation skip to step 2.  
 
-1. If you are creating a new installation of Pencilblue, visit your "globalRoot" hostname to view the /setup page.  Fill out the form provided then proceed to the next step.    
+1. If you are creating a new installation of Pencilblue, visit your "globalRoot" hostname to view the ```/setup``` page.  Fill out the form provided then proceed to the next step.    
 
 2. Vist your "globalRoot" hostname to login to your admin dashboard.  
 
@@ -121,7 +121,7 @@ Some general things to note when using the admin dashboard
 1. If you are logged into the global site, all plugins that are installed are also inherently installed on all sites with the plugin settings set in the global site.  
 2. For an individual site, plugins are installed only on that particular site and its settings are not shared with other sites.
 3. For an individual site, plugins that are installed in the global site will be listed at the bottom of the page with a button labeled "Override".  This button installs the plugin to the individual site so that it can use a set of setting values different from all other sites including the global site.
-4. Themes and logos are set on a site by site basis.  By default, the Pencilblue theme is applied for sites that do not have one chosen.   
+4. Themes and logos are set on a site by site basis.  By default, the PencilBlue theme is applied for sites that do not have one chosen.   
 5. If a logo is not set on an individual site, the logo uploaded to the global site is used.  
 
 ###Settings Section
