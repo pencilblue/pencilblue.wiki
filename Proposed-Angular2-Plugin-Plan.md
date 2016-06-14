@@ -1,8 +1,9 @@
-### Angular2 TypeScript and Bootstrap Compilation of default plugin
+### Angular2 TypeScript/ES2015 and Bootstrap Compilation of default plugin
 
 * Assets will be compiled with gulp
-* All assets (TypeScript, SASS) will reside inside the default plugin folder, in a src folder, and will compile to the plugin's public folder
-* The pencilblue plugin will be modified to use the same routing as other plugins
+* All assets (TypeScript or ES2015, SASS) will reside inside the default plugin folder, in a src folder, and will compile to the plugin's public folder
+* The default plugin will be modified to use the same routing as other plugins
+* We will listen to our user base to determine if we use TypeScript or ES2015
 
 ### Requirements for admin plugins
 
