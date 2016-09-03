@@ -5,12 +5,12 @@
 
 # ![](http://i.imgur.com/B1Di09j.png?1) Windows Installation
 ### Download and install Node.js
-1. In the browser, go to http://nodejs.org/download and download the latest version of the Node.js Windows msi installer for your processor type.
-2. Run the downloaded msi installer file and follow the instructions in the install program.
+1. In the browser, go to http://nodejs.org and download the latest version of the Node.js Windows msi installer for your processor type.
+2. Run the downloaded MSI installer file and follow the instructions in the install program.
 
 ### Download and install MongoDB
-1. In the browser, go to http://www.mongodb.org/downloads and download the latest version of the MongoDB Windows msi installer for your processor type.
-2. Run the downloaded msi installer file and follow the instructions in the install program.
+1. In the browser, go to http://www.mongodb.org and download the latest version of the MongoDB Windows msi installer for your processor type.
+2. Run the downloaded MSI installer file and follow the instructions in the install program.
 
 ### Install git for Windows
 1. In the browser, go to http://git-scm.com/download/win to download the latest version of git for Windows.
@@ -23,12 +23,12 @@
 ### Install and Run PencilBlue
 1. Once pencilblue-cli is installed, in the git bash window (Start Menu -> Git -> Git Bash), cd to the directory that you want the PencilBlue directory to install to.
 2. Run ```pbctrl install [directory]``` where directory is the name of the folder you want PencilBlue to be installed to. Follow the instructions.
-3. cd to the directory you installed PencilBlue to and run ```pbctrl start```
+3. cd to the directory you installed PencilBlue to and run ```npm start```
 4. You should now be able to navigate to your install of PencilBlue through the URL you specified in the install.
 
 # ![](http://i.imgur.com/bnQ2lN3.png?1) Mac Installation
 ### Download and install Node.js
-1. In the browser, go to http://nodejs.org/download and download the latest version of the Node.js Mac pkg installer.
+1. In the browser, go to http://nodejs.org and download the latest version of the Node.js Mac pkg installer.
 2. Run the downloaded pkg installer file and follow the instructions in the install program.
 
 ### Download and install MongoDB
@@ -43,7 +43,7 @@ The easiest way to install MongoDB on Mac is through [Homebrew](brew.sh). If you
 ### Install and Run PencilBlue
 1. Once pencilblue-cli is installed, in the terminal, cd to the directory that you want the PencilBlue directory to install to.
 2. Run ```pbctrl install [directory]``` where directory is the name of the folder you want PencilBlue to be installed to. Follow the instructions.
-3. cd to the directory you installed PencilBlue to and run ```pbctrl start```
+3. cd to the directory you installed PencilBlue to and run ```npm start```
 4. You should now be able to navigate to your install of PencilBlue through the URL you specified in the install.
 
 # ![](http://i.imgur.com/U1ZbThg.png?1) Linux Installation
@@ -75,5 +75,5 @@ The easiest way to install MongoDB on Mac is through [Homebrew](brew.sh). If you
 ### Install and Run PencilBlue
 1. Once pencilblue-cli is installed, in the terminal, cd to the directory that you want the PencilBlue directory to install to.
 2. Run ```pbctrl install [directory]``` where directory is the name of the folder you want PencilBlue to be installed to. Follow the instructions.
-3. cd to the directory you installed PencilBlue to and run ```pbctrl start```
+3. cd to the directory you installed PencilBlue to and run ```npm start```
 4. You should now be able to navigate to your install of PencilBlue through the URL you specified in the install.
