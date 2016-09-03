@@ -1,4 +1,4 @@
-In order to ensure that information is accurate, the system of record will always be the code level documentation in the ```/include/config.js``` file located [here](https://github.com/pencilblue/pencilblue/blob/master/include/config.js#L44).  While we want to insure that information about configuration is easy to find we would prefer it to be accurate.  When in doubt check the source code documentation.  Now on to the part that matters.
+In order to ensure that information is accurate, the system of record will always be the code level documentation in the ```/include/config.js``` file located [here](https://github.com/pencilblue/pencilblue/blob/master/include/config.js#L44).  While we want to insure that information about configuration is easy to find we would prefer it to be accurate.  When in doubt check the source code documentation.  Now, on to the part that matters.
 
 The config.js file allows you to modify the core application settings for PencilBlue. Anything that is set in the core config file, located at ```/include/config.js```, can be overwritten.
 
@@ -27,7 +27,7 @@ Any other variable in the config object file at ```/include/config.js``` can be 
 The out of the box configuration and sample configuration is meant only for local deployments.  It allows users to quickly get PencilBlue running.  Production configurations can be optimized based on your environment and available technologies to allow for horizontal scale.
 
 ### Getting Ready for Production
-Node.js forces developers to think about scale early because it does not automatically scale across all available cores of the server.  In order to address this issue PencilBlue leverages the ```cluster``` module.  When configuredt to do so, PencilBlue will start a master process and spawn a worker for each available core.  This provides the ability to utilize all available server resources if needed.
+Node.js forces developers to think about scale early because it does not automatically scale across all available cores of the server.  In order to address this issue PencilBlue leverages the ```cluster``` module.  When configured to do so, PencilBlue will start a master process and spawn a worker for each available core.  This provides the ability to utilize all available server resources if needed.
 
 The scenario described above means that each PencilBlue process that is started must be stateless as soon as we leverage more than 1 core.  In order to do this we now require another dependency to handle 3 critical PencilBlue services:
 
@@ -36,7 +36,7 @@ The scenario described above means that each PencilBlue process that is started 
 * Service Registry - The ability for each PencilBlue instance to make itself known to each of the other instances.
 * Command Service - The ability for each PencilBlue instance to communicate with another instance.  
 
-The last 3 mentioned services are a bit more obtuse so we'll elaborate.  The media service, out of the box, persists uploaded media to file system of the server that the instance is running on.  This works well for single server deployments but as soon as another server is added to the cluster there is no access to the files on the first server.  Other storage options are necessary to address scale.  
+The last 3 mentioned services are a bit more obtuse so we'll elaborate.  The media service, out of the box, persists uploaded media to MongoDB's Grid FS.  This works well for small files (documents, small images, etc).  However, as soon as the Other storage options are necessary to address scale.  
 
 The service registry comes in handy to track the health of the system and ensure everybody is in sync.  Once logged into the admin screen a table is shown that lists the PencilBlue process and few other details about each of them.  This allows for site administrators to quickly gather details in the event that a process goes down or gets out of sync due to a fatal error.  The registry also provides a listing of who is out there in the cluster.
 
