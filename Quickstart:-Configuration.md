@@ -36,30 +36,30 @@ The scenario described above means that each PencilBlue process that is started 
 * Service Registry - The ability for each PencilBlue instance to make itself known to each of the other instances.
 * Command Service - The ability for each PencilBlue instance to communicate with another instance.  
 
-The last 3 mentioned services are a bit more obtuse so we'll elaborate.  The media service, out of the box, persists uploaded media to MongoDB's Grid FS.  This works well for small files (documents, small images, etc).  However, as soon as the Other storage options are necessary to address scale.  
+The last 3 mentioned services are a bit more obtuse so we'll elaborate.  The media service, out of the box, persists uploaded media to MongoDB's Grid FS.  This works well for small files (documents, small images, etc).  However, as soon as the files grow large in number and/or size it is time to consider other storage options.    
 
-The service registry comes in handy to track the health of the system and ensure everybody is in sync.  Once logged into the admin screen a table is shown that lists the PencilBlue process and few other details about each of them.  This allows for site administrators to quickly gather details in the event that a process goes down or gets out of sync due to a fatal error.  The registry also provides a listing of who is out there in the cluster.
+The service registry comes in handy to track the health of the system and ensure each PB process is in sync.  Once logged into the admin screen a table is shown that lists the PencilBlue process and few other details about each of them.  This allows for site administrators to quickly gather details in the event that a process goes down or gets out of sync due to a fatal error.  The registry also provides a listing of who is out there in the cluster.
 
 The command service is built on top of the service registry.  The command service provides the ability to send a messages back and forth between 1 or more PencilBlue processes.  The best example of usage is our plugin framework.  When a plugin is installed or uninstalled each instance in the cluster must sync up.  The command services allows a single instance to get a listing of all instances via the service registry and then send a command to each one through the command service to perform the designated action.  
 
-We explain the above in order to provide an understanding for why other technologies become necessary for production deployments.  For each of the 4 services mentioned above PencilBlue comes with multiple *providers* in order to support as many configurations as possible.  In addition, the plugin framework allows developers to build there own implementations of these services should the out of the box options not fit their needs.  In some cases we have already done that.  Below we have outlined the options available for each service.
+We explain the above in order to provide an understanding for why other technologies become necessary for production deployments.  For each of the 4 services mentioned above PencilBlue comes with multiple *providers* in order to support as many configurations as possible.  In addition, the plugin framework allows developers to build their own implementations of these services should the out of the box options not fit their needs.  In some cases we have already done that.  Below we have outlined the options available for each service.
 
-*Current as of 12/7/2014*
+*Current as of 09/03/2016*
 
 **Media Service:**
-* File System (default)
-* Mongo GridFS
-* Dropbox (plugin)
+* File System - single server only
+* Mongo GridFS (default)
+* Dropbox (plugin) - Dropbox v1 API is now deprecated
 * S3 (plugin)
 
 **Session Storage:**
 * Mongo (default)
-* Redis
-* Memory (via FakeRedis module, only supports single instance)
+* Redis - recommended for production deployments for speed
+* Memory (via FakeRedis module, only supports single process)
 
 **Service Registry:**
 * Mongo (default)
-* Redis
+* Redis - recommended for production deployments due to Mongo's 60min document TTL
 * Memory (via FakeRedis module, only supports single instance)
 
 **CommandService:**
