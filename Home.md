@@ -5,6 +5,6 @@
 [Tutorial articles](https://github.com/pencilblue/pencilblue/wiki/Quickstart-Guide)
 
 [API Reference](http://pencilblue.github.io)
-* Previous versions located at: [http://pencilblue.github.io/archive/0.7.0](http://pencilblue.github.io/archive/[version])
+* Previous versions located at: [http://pencilblue.github.io/archive/{version}](http://pencilblue.github.io/archive/0.7.0)
 
 [Requested Plugins](https://github.com/pencilblue/pencilblue/wiki/Requested-Plugins)
