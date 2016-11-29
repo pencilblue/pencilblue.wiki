@@ -2,7 +2,7 @@
 
 ### [Quickstart Guide](https://github.com/pencilblue/pencilblue/wiki/Quickstart%20Guide)
 
-[Tutorial articles](https://pencilblue.org/section/tutorials)
+[Tutorial articles](https://github.com/pencilblue/pencilblue/wiki/Quickstart-Guide)
 
 [PencilBlue documentation](http://pencilblue.github.io)
 
