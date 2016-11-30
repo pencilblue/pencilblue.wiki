@@ -16,6 +16,5 @@
 * [Heroku and Compose](https://github.com/pencilblue/pencilblue/wiki/Cloud-Hosting:-Heroku-and-Compose)
 
 # Other Links
-* [Tutorial articles](https://pencilblue.org/section/tutorials)
 * [PencilBlue documentation](http://pencilblue.github.io)
 * [Requested Plugins](https://github.com/pencilblue/pencilblue/wiki/Requested-Plugins)
