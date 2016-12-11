@@ -1,4 +1,4 @@
-The core of the platform does not provide a mechanism to control CORS at a global level.  Instead, the platform allows for developers to control which end-points are available to other domains by wildcarding routes.  It is our plan to include basic functionality in future releases.  
+The core of the platform does not provide a mechanism to control CORS.  Instead, the platform allows for developers to control which end-points are available to other domains by wildcarding routes.  Developers can also enable CORS support at a global routing level.  An example can be found [here](https://gist.github.com/brianhyder/f011cdea8a6cce1128ba6ff86e9a10a1#file-cors-js).
 
 Developers will need to create a controller for their plugin(s) that register the route patterns that should be provided for their CORS requests.  The real trick is to ensure that the *Access-Control-Allow-Origin* header is appropriately set for each end-point that will be shared across origins.  This will have to be in two places: 
 
